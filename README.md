@@ -1,16 +1,29 @@
+<a href="https://mustakim.bro.bd"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6d28d9,50:db2777,100:f97316&height=190&section=header&text=Mustakim%20Akunjee&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Entrepreneur%20%C2%B7%20Web%20Developer%20%C2%B7%20Human%20Rights%20Activist&descSize=17&descAlignY=58&animation=fadeIn" alt="Mustakim Akunjee"></a>
+
 <div align="center">
 
-# Hi, I'm Mustakim Akunjee 👋
-
-<a href="https://mustakim.bro.bd"><img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=560&lines=Entrepreneur+%26+Founder+of+Fanrmer+Limited;Web+Developer+from+Khulna%2C+Bangladesh;Youth+Organizer+%26+Human+Rights+Activist;Building+websites+that+serve+people" alt="Entrepreneur · Web Developer · Youth Organizer · Human Rights Activist"></a>
-
-**Entrepreneur · Web Developer · Youth Organizer · Human Rights Activist** — from Khulna, Bangladesh
+<a href="https://mustakim.bro.bd"><img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=560&lines=Founder+%26+CEO+of+Fanrmer+Limited;Web+Developer+from+Khulna%2C+Bangladesh;Youth+Organizer+%26+Human+Rights+Activist;Building+websites+that+serve+people" alt="Founder & CEO of Fanrmer Limited · Web Developer · Youth Organizer · Human Rights Activist"></a>
 
 [![Website](https://img.shields.io/badge/mustakim.bro.bd-Website-6d28d9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mustakim.bro.bd)
 [![Bangla](https://img.shields.io/badge/Bangla-Website-db2777?style=for-the-badge&logo=googletranslate&logoColor=white)](https://mustakim.bro.bd/bn/)
-[![Email](https://img.shields.io/badge/Email-mustakimakunjee%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mustakimakunjee@gmail.com)
+[![Email](https://img.shields.io/badge/Email-Say_hello-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mustakimakunjee@gmail.com)
+[![Fanrmer](https://img.shields.io/badge/Fanrmer_Limited-Hire_us-f97316?style=for-the-badge&logo=rocket&logoColor=white)](https://www.fanrmer.com.bd/)
+
+<img src="https://komarev.com/ghpvc/?username=mustakimakunjee&label=Profile%20views&color=8b5cf6&style=flat-square" alt="Profile views">
 
 </div>
+
+---
+
+### 🙋‍♂️ About me
+
+- 🌊 Born and raised in **Khulna**, the gateway to the Sundarbans
+- 🏢 I run **[Fanrmer Limited](https://www.fanrmer.com.bd/)**, building websites and digital solutions for businesses and organizations
+- 🩸 Started **[Blood Hood](https://bloodhood.pro.bd/)** so anyone can find a blood donor fast, for free
+- ⚖️ Work for human rights and youth development in Khulna and Batiaghata
+- 🎮 Help organize esports games and events
+- 📣 A community of **290K+** people follows me on Facebook
+- 💬 Ask me about **websites, booking & payment systems, PHP, cPanel and Vercel**
 
 ---
 
@@ -31,27 +44,30 @@
 
 ### 🌐 Websites I've built
 
-| Website | What it is |
-|---|---|
-| [mustakim.bro.bd](https://mustakim.bro.bd) | My personal portfolio (English & বাংলা) |
-| [khulnasetup.com.bd](https://khulnasetup.com.bd/) | Sundarbans cruise booking with online payment |
-| [bloodhood.pro.bd](https://bloodhood.pro.bd/) | Blood donor search & emergency requests |
-| [sjs.pro.bd](https://sjs.pro.bd/) | Swapnachura Jubo Sangathan — members, dues, reports |
-| [Search Human Rights Society Bangladesh](https://search-human-rights-society-banglad-two.vercel.app/) | Human rights organization website |
+| | Website | What it does |
+|:-:|---|---|
+| 👤 | [**mustakim.bro.bd**](https://mustakim.bro.bd) | My personal portfolio, in English & বাংলা |
+| 🚢 | [**khulnasetup.com.bd**](https://khulnasetup.com.bd/) | Sundarbans cruise booking — cabins, online payment, SMS & PDF tickets |
+| 🩸 | [**bloodhood.pro.bd**](https://bloodhood.pro.bd/) | Blood donor search & emergency blood requests across Bangladesh |
+| 🤝 | [**sjs.pro.bd**](https://sjs.pro.bd/) | Youth organization site — member portal, monthly dues, ID cards with QR, PDF reports |
+| ⚖️ | [**Search Human Rights Society Bangladesh**](https://search-human-rights-society-banglad-two.vercel.app/) | Human rights organization website |
 
 ---
 
-### 🛠️ What I build with
+### 🛠️ Tools I build with
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+<p align="left">
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,python,git,github,githubactions,vercel,vscode&theme=dark" alt="HTML, CSS, JavaScript, PHP, MySQL, Python, Git, GitHub, GitHub Actions, Vercel, VS Code"></a>
+</p>
+
 ![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![bKash](https://img.shields.io/badge/bKash_Payment-E2136E?style=flat-square&logoColor=white)
+![SEO](https://img.shields.io/badge/SEO-Google_Search_Console-4285F4?style=flat-square&logo=googlesearchconsole&logoColor=white)
+![Bilingual](https://img.shields.io/badge/Bilingual_sites-Bangla_%26_English-16a34a?style=flat-square)
+
+---
+
+### 📈 GitHub activity
 
 <div align="center">
 
@@ -72,6 +88,6 @@
 [![Google Developers](https://img.shields.io/badge/Google_Developers-Profile-4285F4?style=flat-square&logo=google&logoColor=white)](https://g.dev/Mustakimakunjee)
 [![All links](https://img.shields.io/badge/All_links-akunjee.bio.link-111827?style=flat-square&logo=linktree&logoColor=white)](https://akunjee.bio.link/)
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,50:db2777,100:6d28d9&height=110&section=footer" alt="">
 
 <sub>This repository holds the source of mustakim.bro.bd (deployed on Vercel from `main`). After editing `index.html`, run `python3 build.py` to regenerate the Bangla page (`bn/index.html`) and `sitemap.xml`.</sub>
