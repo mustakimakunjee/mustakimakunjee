@@ -3,10 +3,10 @@
 # Hi, I'm Mustakim Akunjee 👋
 
 **Entrepreneur · Web Developer · Youth Organizer · Human Rights Activist**
-<br>from Khulna, Bangladesh 🇧🇩
+<br>from Khulna, Bangladesh
 
 [![Website](https://img.shields.io/badge/mustakim.bro.bd-Website-6d28d9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mustakim.bro.bd)
-[![বাংলা](https://img.shields.io/badge/বাংলা-ওয়েবসাইট-db2777?style=for-the-badge&logo=googletranslate&logoColor=white)](https://mustakim.bro.bd/bn/)
+[![Bangla](https://img.shields.io/badge/Bangla-Website-db2777?style=for-the-badge&logo=googletranslate&logoColor=white)](https://mustakim.bro.bd/bn/)
 [![Email](https://img.shields.io/badge/Email-mustakimakunjee%40gmail.com-ea4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mustakimakunjee@gmail.com)
 
 </div>
