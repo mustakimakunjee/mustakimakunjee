@@ -37,7 +37,6 @@
 | [bloodhood.pro.bd](https://bloodhood.pro.bd/) | Blood donor search & emergency requests |
 | [sjs.pro.bd](https://sjs.pro.bd/) | Swapnachura Jubo Sangathan — members, dues, reports |
 | [Search Human Rights Society Bangladesh](https://search-human-rights-society-banglad-two.vercel.app/) | Human rights organization website |
-| [দেশনেতার চাঁদা ক্যালকুলেটর](https://deshneta-chada-calculation-deshneta-lyart.vercel.app/) | A small Bangla calculator tool |
 
 ---
 
