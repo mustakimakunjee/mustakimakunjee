@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<a href="https://mustakim.bro.bd"><img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=560&lines=Founder+%26+CEO+of+Fanrmer+Limited;Web+Developer+from+Khulna%2C+Bangladesh;Youth+Organizer+%26+Human+Rights+Activist;Building+websites+that+serve+people" alt="Founder & CEO of Fanrmer Limited · Web Developer · Youth Organizer · Human Rights Activist"></a>
+<a href="https://mustakim.bro.bd"><img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans&weight=700&size=22&duration=2800&pause=900&color=8B5CF6&center=true&vCenter=true&width=560&lines=Founder+%26+CEO+of+Fanrmer+Limited;Web+Developer+from+Khulna%2C+Bangladesh;Youth+Organizer+%26+Human+Rights+Activist;Building+Fanrmer+Studio%3A+story+to+video+with+AI;Building+websites+that+serve+people" alt="Founder & CEO of Fanrmer Limited · Web Developer · Youth Organizer · Human Rights Activist"></a>
 
 [![Website](https://img.shields.io/badge/mustakim.bro.bd-Website-6d28d9?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mustakim.bro.bd)
 [![Bangla](https://img.shields.io/badge/Bangla-Website-db2777?style=for-the-badge&logo=googletranslate&logoColor=white)](https://mustakim.bro.bd/bn/)
@@ -19,6 +19,7 @@
 
 - 🌊 Born and raised in **Khulna**, the gateway to the Sundarbans
 - 🏢 I run **[Fanrmer Limited](https://www.fanrmer.com.bd/)**, building websites and digital solutions for businesses and organizations
+- 🎬 Building **[Fanrmer Studio](https://studio.fanrmer.com.bd/)**, which turns a story into a finished video with AI voice-over
 - 🩸 Started **[Blood Hood](https://bloodhood.pro.bd/)** so anyone can find a blood donor fast, for free
 - ⚖️ Work for human rights and youth development in Khulna and Batiaghata
 - 🎮 Help organize esports games and events
@@ -47,6 +48,7 @@
 | | Website | What it does |
 |:-:|---|---|
 | 👤 | [**mustakim.bro.bd**](https://mustakim.bro.bd) | My personal portfolio, in English & বাংলা |
+| 🎬 | [**studio.fanrmer.com.bd**](https://studio.fanrmer.com.bd/) | Fanrmer Studio — write a story, paste the code any AI makes, add an AI voice-over and export an MP4 video right in the browser |
 | 🚢 | [**khulnasetup.com.bd**](https://khulnasetup.com.bd/) | Sundarbans cruise booking — cabins, online payment, SMS & PDF tickets |
 | 🩸 | [**bloodhood.pro.bd**](https://bloodhood.pro.bd/) | Blood donor search & emergency blood requests across Bangladesh |
 | 🤝 | [**sjs.pro.bd**](https://sjs.pro.bd/) | Youth organization site — member portal, monthly dues, ID cards with QR, PDF reports |
