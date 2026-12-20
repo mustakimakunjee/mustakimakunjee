@@ -313,6 +313,9 @@ html[lang="bn"] .bh h4{letter-spacing:0;text-transform:none;font-size:.95rem}
 .mos button:hover img{transform:scale(1.08)}
 .mos button::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
 .c2{grid-column:span 2}.c3{grid-column:span 3}.c4{grid-column:span 4}.c6{grid-column:span 6}.r2{grid-row:span 2}
+.mos .more{display:none}
+.mos [data-more]::before{content:attr(data-more);position:absolute;inset:0;z-index:1;display:grid;place-items:center;border-radius:inherit;background:rgba(7,10,28,.55);color:#fff;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;letter-spacing:-.02em;transition:background .3s}
+.mos [data-more]:hover::before{background:rgba(139,92,246,.45)}
 @media(max-width:900px){.ev .gl{grid-template-columns:1fr;padding:1.3rem;gap:1.3rem}.mos{grid-auto-rows:5.8rem}.ev{padding-left:2.6rem}.tl::before{left:.68rem}.ev .dot{left:0;width:1.4rem;height:1.4rem}}
 
 .mas{columns:4 230px;column-gap:1rem}
@@ -604,13 +607,12 @@ footer .logo{color:#fff}
         <div><span class="when" data-bn="খুলনা · বরিশাল">Khulna · Barishal</span><h3>Volunteer for Bangladesh</h3><p data-bn="বটিয়াঘাটা উপজেলা বোর্ডের সাধারণ সম্পাদক হিসেবে সারা অঞ্চলের তরুণ স্বেচ্ছাসেবকদের সাথে কাজ করি।">As General Secretary of the Batiaghata Upazila Board, I work with young volunteers from across the region.</p><p data-bn="<strong>VBD খুলনা জেলা রিইউনিয়ন ২০২৬</strong> (ডিসেম্বর ২০২৬): ক্রেস্ট আর উত্তরীয় দিয়ে সম্মাননা পেয়েছি, স্বেচ্ছাসেবকদের সামনে কথা বলেছি, আর VBD খুলনা জেলার গাছে নিজের আঙুলের ছাপ রেখেছি।"><strong>VBD Khulna District Reunion 2026</strong> (December 2026): received a crest and a shawl, spoke to the volunteers, and left my fingerprint on the VBD Khulna District tree.</p><p data-bn="<strong>ইয়ুথ ইমপ্যাক্ট সামিট ২০২৬</strong>, বরিশাল: Volunteer for Bangladesh-এর বরিশাল জেলার আয়োজনে সারা অঞ্চলের তরুণ স্বেচ্ছাসেবকদের সাথে।"><strong>Youth Impact Summit 2026</strong>, Barishal: with young volunteers from across the region at Volunteer for Bangladesh's Barishal District summit.</p><a class="go2" href="https://www.facebook.com/VolunteerforBangladesh" target="_blank" rel="noopener"><svg><use href="#i-fb"/></svg><span>Volunteer for Bangladesh</span></a></div>
         <div class="mos">
           <button class="c4 r2" data-full="/assets/img/vbd-kr-crest.webp"><img src="/assets/img/vbd-kr-crest-s.webp" alt="Mustakim Akunjee receiving a crest at VBD Khulna District Reunion 2026, Volunteer for Bangladesh" loading="lazy"></button>
-          <button class="c2 r2" data-full="/assets/img/vbd-kr-tree.webp"><img src="/assets/img/vbd-kr-tree-s.webp" alt="Mustakim Akunjee adding a fingerprint to the VBD Khulna District tree" loading="lazy"></button>
+          <button class="c2 r2" data-full="/assets/img/vbd-kr-tree-2.webp"><img src="/assets/img/vbd-kr-tree-2-s.webp" alt="Mustakim Akunjee at the VBD Khulna District fingerprint tree" loading="lazy"></button>
           <button class="c3 r2" data-full="/assets/img/vbd-kr-shawl.webp"><img src="/assets/img/vbd-kr-shawl-s.webp" alt="Mustakim Akunjee being given a shawl at VBD Khulna District Reunion 2026" loading="lazy"></button>
           <button class="c3 r2" data-full="/assets/img/vbd-kr-speech.webp"><img src="/assets/img/vbd-kr-speech-s.webp" alt="Mustakim Akunjee speaking at VBD Khulna District Reunion 2026" loading="lazy"></button>
-          <button class="c2 r2" data-full="/assets/img/vbd-kr-tree-2.webp"><img src="/assets/img/vbd-kr-tree-2-s.webp" alt="Mustakim Akunjee at the VBD Khulna District fingerprint tree" loading="lazy"></button>
           <button class="c4 r2" data-full="/assets/img/vbd-kr-sign.webp"><img src="/assets/img/vbd-kr-sign-s.webp" alt="Mustakim Akunjee signing at the registration desk, VBD Khulna District Reunion 2026" loading="lazy"></button>
-          <button class="c4 r2" data-full="/assets/img/yis-1.webp"><img src="/assets/img/yis-1-s.webp" alt="Mustakim Akunjee at the Youth Impact Summit 2026, Barishal" loading="lazy"></button>
           <button class="c2 r2" data-full="/assets/img/yis-2.webp"><img src="/assets/img/yis-2-s.webp" alt="Mustakim Akunjee at Youth Impact Summit 2026, Volunteer for Bangladesh" loading="lazy"></button>
+          <button class="c4 r2" data-full="/assets/img/yis-1.webp"><img src="/assets/img/yis-1-s.webp" alt="Mustakim Akunjee at the Youth Impact Summit 2026, Barishal" loading="lazy"></button>
         </div>
       </div></article>
       <article class="ev rv" data-cat="esports"><span class="dot"></span><div class="gl">
@@ -754,9 +756,10 @@ if(fine&&!reduce){
 
 q('.filters button').forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f;q('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});q('.ev').forEach(function(s){var on=f==='all'||s.dataset.cat===f;s.classList.toggle('off',!on);if(on)s.classList.add('in')})})});
 
+q('.mos').forEach(function(m){var b=q('[data-full]',m);if(b.length>6){for(var i=6;i<b.length;i++)b[i].classList.add('more');b[5].setAttribute('data-more','+'+(b.length-6))}});
 var lb=d.getElementById('lb'),li=lb.querySelector('img'),lc=lb.querySelector('figcaption'),cn=d.getElementById('lbc'),list=[],idx=0,lastF=null;
 function show(i){idx=(i+list.length)%list.length;var b=list[idx],im=b.querySelector('img');li.src=b.dataset.full;li.alt=im.alt;lc.textContent=im.alt;cn.textContent=(idx+1)+' / '+list.length}
-function open(b){list=q('[data-full]').filter(function(x){return x.offsetParent!==null});lastF=b;show(list.indexOf(b));lb.classList.add('on');d.body.style.overflow='hidden';lb.querySelector('.x').focus()}
+function open(b){var m=b.closest('.mos');list=q('[data-full]').filter(function(x){return x.offsetParent!==null||(m&&m.contains(x))});lastF=b;show(list.indexOf(b));lb.classList.add('on');d.body.style.overflow='hidden';lb.querySelector('.x').focus()}
 function close(){lb.classList.remove('on');d.body.style.overflow='';lastF&&lastF.focus()}
 d.addEventListener('click',function(e){var b=e.target.closest('[data-full]');if(b)open(b)});
 lb.querySelector('.x').onclick=close;lb.querySelector('.pv').onclick=function(){show(idx-1)};lb.querySelector('.nx').onclick=function(){show(idx+1)};
