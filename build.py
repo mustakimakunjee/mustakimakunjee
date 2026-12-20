@@ -4,6 +4,11 @@ import re, html, datetime, pathlib
 root = pathlib.Path(__file__).parent
 s = (root / 'index.html').read_text(encoding='utf-8')
 today = datetime.date.today().isoformat()
+# keep the "last updated" date that Google reads current
+s2 = re.sub(r'"dateModified":"[\d-]+"', f'"dateModified":"{today}"', s, count=1)
+if s2 != s:
+    s = s2
+    (root / 'index.html').write_text(s, encoding='utf-8')
 
 def swap(m):
     tag, attrs, inner = m.group(1), m.group(2), m.group(3)
@@ -22,6 +27,10 @@ bn = bn.replace('<meta property="og:url" content="https://mustakim.bro.bd/">', '
 bn = bn.replace('<meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="bn_BD">', '<meta property="og:locale" content="bn_BD"><meta property="og:locale:alternate" content="en_US">', 1)
 bn = re.sub(r'<meta property="og:title" content="[^"]*">', '<meta property="og:title" content="মুস্তাকিম আকুঞ্জী (Mustakim Akunjee)">', bn, count=1)
 bn = re.sub(r'<meta property="og:description" content="[^"]*">', '<meta property="og:description" content="Fanrmer Limited-এর প্রতিষ্ঠাতা ও সিইও, Blood Hood-এর প্রতিষ্ঠাতা, মানবাধিকার কর্মী ও যুব সংগঠক, খুলনা।">', bn, count=1)
+bn = re.sub(r'<meta name="twitter:title" content="[^"]*">', '<meta name="twitter:title" content="মুস্তাকিম আকুঞ্জী (Mustakim Akunjee)">', bn, count=1)
+bn = re.sub(r'<meta name="twitter:description" content="[^"]*">', '<meta name="twitter:description" content="খুলনার উদ্যোক্তা, ওয়েব ডেভেলপার ও মানবাধিকার কর্মী।">', bn, count=1)
+bn = bn.replace('<meta property="og:image:alt" content="Mustakim Akunjee">', '<meta property="og:image:alt" content="মুস্তাকিম আকুঞ্জী (Mustakim Akunjee)">', 1)
+bn = bn.replace('<b id="role">an Entrepreneur</b>', '<b id="role">উদ্যোক্তা</b>', 1)
 bn = bn.replace('<button class="lang" type="button" aria-label="বাংলায় দেখুন">বাংলা</button>', '<button class="lang" type="button" aria-label="View in English">English</button>', 1)
 bn = bn.replace('aria-label="Mustakim Akunjee, home"', 'aria-label="মুস্তাকিম আকুঞ্জী, হোম"')
 bn = bn.replace('"@id":"https://mustakim.bro.bd/#profile","url":"https://mustakim.bro.bd/"', '"@id":"https://mustakim.bro.bd/bn/#profile","url":"https://mustakim.bro.bd/bn/"')
