@@ -307,6 +307,12 @@ html[lang="bn"] .bh h4{letter-spacing:0;text-transform:none;font-size:.95rem}
 .ev .when{display:inline-block;font-size:.8rem;font-weight:700;padding:.3rem .75rem;border-radius:99px;background:rgba(34,211,238,.12);color:#67E8F9;border:1px solid rgba(34,211,238,.25)}
 .ev h3{font-size:clamp(1.4rem,2.5vw,1.9rem);font-weight:800;letter-spacing:-.025em;line-height:1.15;margin:.9rem 0 .7rem}
 .ev p{color:var(--mu)}
+.ev .txt p+p{margin-top:.6rem}
+.ev .txt.clamp{max-height:9.9em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+.ev .txt.clamp.open{max-height:none;-webkit-mask-image:none;mask-image:none}
+.seemore{display:inline-flex;align-items:center;gap:.3rem;margin-top:.6rem;padding:0;border:0;background:none;color:#A78BFA;font:inherit;font-size:.9rem;font-weight:700;cursor:pointer}
+.seemore:hover{color:#F0ABFC}
+@media(max-width:600px){.ev .txt.clamp{max-height:11.5em}}
 .mos{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:8rem;gap:.55rem}
 .mos button{position:relative;padding:0;border:0;border-radius:16px;overflow:hidden;cursor:zoom-in;background:var(--bg2)}
 .mos img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--e)}
@@ -727,6 +733,7 @@ var roles={en:['an Entrepreneur','a Web Developer','a Human Rights Activist','a 
 var ri=0,ci=0,del=false,R=d.getElementById('role');
 function setLang(l){lang=l;root.lang=l;els.forEach(function(e){e.innerHTML=l==='bn'?e.dataset.bn:e.dataset.en});q('.lang').forEach(function(b){b.textContent=l==='bn'?'English':'বাংলা';b.setAttribute('aria-label',l==='bn'?'View in English':'বাংলায় দেখুন')});try{localStorage.setItem('lang',l)}catch(e){}ri=0;ci=0;del=false;if(reduce)R.textContent=roles[l][0]}
 lang=root.lang==='bn'?'bn':'en';
+q('.ev .gl>div:first-child').forEach(function(c){var ps=q('p',c);if(!ps.length)return;var w=d.createElement('div');w.className='txt';c.insertBefore(w,ps[0]);ps.forEach(function(x){w.appendChild(x)});w.classList.add('clamp');var lh=parseFloat(getComputedStyle(w).lineHeight)||24;if(w.scrollHeight<=w.clientHeight+lh*1.5){w.classList.remove('clamp');return}var t=lang==='bn'?['আরও দেখুন','কম দেখুন']:['See more','See less'],b=d.createElement('button');b.type='button';b.className='seemore';b.textContent=t[0];b.setAttribute('aria-expanded','false');c.insertBefore(b,w.nextSibling);b.addEventListener('click',function(){var o=w.classList.toggle('open');b.textContent=t[o?1:0];b.setAttribute('aria-expanded',o?'true':'false')})});
 q('.lang').forEach(function(b){b.addEventListener('click',function(){location.href=(lang==='bn'?'/':'/bn/')+location.hash})});
 
 var seg=window.Intl&&Intl.Segmenter?new Intl.Segmenter(lang,{granularity:'grapheme'}):null;function gs(t){return seg?[].map.call(seg.segment(t),function(x){return x.segment}):Array.from(t)}
