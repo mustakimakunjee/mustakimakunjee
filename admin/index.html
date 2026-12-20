@@ -252,6 +252,7 @@ async function encode(bmp,edge,q){
 }
 async function addFiles(files){
   if(!files||!files.length)return;keepInfo();
+  busy=true;var sb=f('saveb');sb.disabled=true;
   msg('ছবি তৈরি হচ্ছে…','info');
   var front=f('pfront').checked,added=[],bad=0;
   for(var i=0;i<files.length;i++){
@@ -261,6 +262,7 @@ async function addFiles(files){
       added.push({_blob:full.blob,_thumb:th.blob,_url:URL.createObjectURL(th.blob),ext:full.ext==='webp'?undefined:full.ext,r:Math.round(bmp.width/bmp.height*100)/100,w:3,hide:false});
     }catch(e){bad++}
   }
+  busy=false;sb.disabled=false;
   ed.photos=front?added.concat(ed.photos):ed.photos.concat(added);
   ed.layout=true;limitSix(front?null:added);
   msg(bad?bad+'টা ছবি খোলা যায়নি (HEIC হলে JPG করে দাও)।':'','err');
