@@ -357,7 +357,8 @@ footer .wrap{color:var(--mu2);font-size:.9rem;border-top:1px solid var(--stroke)
 .ft-links{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem}
 .ft-links a{color:var(--mu);font-weight:600;transition:color .3s}
 .ft-links a:hover{color:#fff}
-.ft-bot{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px solid var(--stroke)}
+.ft-bot{position:relative;display:flex;justify-content:center;align-items:center;min-height:2.8rem;margin-top:1.8rem;padding:1.4rem 3.4rem 0;border-top:1px solid var(--stroke);text-align:center}
+.ft-bot .totop{position:absolute;right:0;bottom:0}
 @media(max-width:600px){.ft-top{flex-direction:column;align-items:flex-start}}
 footer .logo{color:#fff}
 .totop{width:2.8rem;height:2.8rem;border-radius:14px;display:grid;place-items:center;background:var(--glass);border:1px solid var(--stroke);transition:all .3s}
@@ -717,13 +718,6 @@ footer .logo{color:#fff}
         <a class="logo" href="#top"><em><img src="/assets/logo.svg" alt="" width="36" height="36"></em><span>Mustakim Akunjee</span></a>
         <p data-bn="উদ্যোক্তা · যুব সংগঠক · মানবাধিকার কর্মী">উদ্যোক্তা · যুব সংগঠক · মানবাধিকার কর্মী</p>
       </div>
-      <nav class="ft-links" aria-label="Footer">
-        <a href="#about" data-bn="পরিচয়">পরিচয়</a>
-        <a href="#roles" data-bn="দায়িত্ব">দায়িত্ব</a>
-        <a href="#journey" data-bn="যাত্রা">যাত্রা</a>
-        <a href="#gallery" data-bn="গ্যালারি">গ্যালারি</a>
-        <a href="#contact" data-bn="যোগাযোগ">যোগাযোগ</a>
-      </nav>
       <div class="socials ft-soc">
           <a href="https://www.facebook.com/momo.akunjee" target="_blank" rel="noopener me" aria-label="Mustakim Akunjee on Facebook"><svg><use href="#i-fb"/></svg></a>
           <a href="https://instagram.com/mustakimakunjee" target="_blank" rel="noopener me" aria-label="Mustakim Akunjee on Instagram"><svg><use href="#i-ig"/></svg></a>
