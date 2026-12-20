@@ -1,0 +1,78 @@
+{
+ "contact": {
+  "whatsapp": "+880 1867-334224",
+  "phone": "+880 9649-515555",
+  "email": "mustakimakunjee@gmail.com"
+ },
+ "numbers": {
+  "fb_profile": 293,
+  "fb_page": 25,
+  "bloodhood": 1,
+  "roles": 6,
+  "ventures": 2
+ },
+ "fb_page_url": "https://www.facebook.com/earki.momo",
+ "about": {
+  "location": {
+   "en": "Khulna, Bangladesh",
+   "bn": "খুলনা, বাংলাদেশ"
+  },
+  "studies": {
+   "en": "Khulna Polytechnic Institute",
+   "bn": "খুলনা পলিটেকনিক ইনস্টিটিউট"
+  }
+ },
+ "social": [
+  {
+   "name": "Facebook",
+   "url": "https://www.facebook.com/momo.akunjee",
+   "icon": "fb",
+   "footer": true
+  },
+  {
+   "name": "Instagram",
+   "url": "https://instagram.com/mustakimakunjee",
+   "icon": "ig",
+   "footer": true
+  },
+  {
+   "name": "LinkedIn",
+   "url": "https://www.linkedin.com/in/mustakimakunjee",
+   "icon": "in",
+   "footer": true
+  },
+  {
+   "name": "GitHub",
+   "url": "https://github.com/mustakimakunjee",
+   "icon": "gh",
+   "footer": true
+  },
+  {
+   "name": "X",
+   "url": "https://twitter.com/mustakimakunjee",
+   "icon": "x",
+   "footer": true
+  },
+  {
+   "name": "Telegram",
+   "url": "https://t.me/mustakimakunjee",
+   "icon": "tg",
+   "footer": false
+  },
+  {
+   "name": "Twitch",
+   "url": "https://www.twitch.tv/mustakimakunjee",
+   "icon": "tw",
+   "footer": false
+  },
+  {
+   "name": "Google Developers",
+   "url": "https://g.dev/Mustakimakunjee",
+   "icon": "code",
+   "footer": false
+  }
+ ],
+ "same_as_extra": [
+  "https://akunjee.bio.link/"
+ ]
+}

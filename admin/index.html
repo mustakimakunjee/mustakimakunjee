@@ -83,10 +83,10 @@ details[open] summary{margin-bottom:.4rem}
 <script>
 (function(){
 'use strict';
-var OWNER='mustakimakunjee',REPO='mustakimakunjee',BRANCH='main',FILE='data/journey.json',API='https://api.github.com';
+var OWNER='mustakimakunjee',REPO='mustakimakunjee',BRANCH='main',FILE='data/journey.json',SFILE='data/site.json',API='https://api.github.com';
 var CATS=[['rights','মানবাধিকার'],['youth','যুব ও নাগরিক'],['esports','ই-স্পোর্টস'],['community','সমাজ ও প্রকৃতি']];
 var app=document.getElementById('app'),msgEl=document.getElementById('msg'),savebar=document.getElementById('savebar');
-var token=localStorage.getItem('gh_token')||'',data=null,loadedSha=null,ed=null,busy=false;
+var token=localStorage.getItem('gh_token')||'',data=null,loadedSha=null,site=null,siteSha=null,ed=null,mode='list',busy=false;
 
 function h(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function msg(t,k){msgEl.innerHTML=t?'<div class="msg '+(k||'info')+'">'+t+'</div>':'';if(t)window.scrollTo({top:0,behavior:'smooth'})}
@@ -146,8 +146,9 @@ async function startLogin(){
 
 // ---------- load ----------
 async function load(){
-  var j=await gh('/repos/'+OWNER+'/'+REPO+'/contents/'+FILE+'?ref='+BRANCH);
-  data=JSON.parse(unb64(j.content));loadedSha=j.sha;
+  var R='/repos/'+OWNER+'/'+REPO+'/contents/';
+  var a=await Promise.all([gh(R+FILE+'?ref='+BRANCH),gh(R+SFILE+'?ref='+BRANCH)]);
+  data=JSON.parse(unb64(a[0].content));loadedSha=a[0].sha;site=JSON.parse(unb64(a[1].content));siteSha=a[1].sha;
 }
 async function start(){
   if(!token){showLogin();return}
@@ -162,8 +163,9 @@ async function start(){
 // ---------- list ----------
 function catName(c){for(var i=0;i<CATS.length;i++)if(CATS[i][0]===c)return CATS[i][1];return c}
 function showList(){
-  ed=null;savebar.classList.add('hide');
-  var html='<div class="gl"><h1>Journey কার্ড</h1><p class="mu">কার্ডে চাপলে নতুন প্রোগ্রাম, লেখা আর ছবি যোগ করতে পারবে। ↑↓ দিয়ে সাইটে কার্ডের ক্রম বদলাও।</p></div>';
+  ed=null;mode='list';savebar.classList.add('hide');
+  var html='<div class="gl card"><span class="ph" style="display:grid;place-items:center;font-size:1.8rem">⚙️</span><div class="t" data-site="1"><b>সাইটের তথ্য</b><span class="mu">নাম্বার, ইমেইল, সোশ্যাল লিংক, ফলোয়ার, সংখ্যা</span></div><button class="btn s p" data-site="1">খোলো</button></div>';
+  html+='<div class="gl"><h1>Journey কার্ড</h1><p class="mu">কার্ডে চাপলে নতুন প্রোগ্রাম, লেখা আর ছবি যোগ করতে পারবে। ↑↓ দিয়ে সাইটে কার্ডের ক্রম বদলাও।</p></div>';
   data.cards.forEach(function(c,i){
     var p=(c.photos||[]).filter(function(x){return !x.hide})[0]||(c.photos||[])[0];
     html+='<div class="gl card"><div class="ord"><button class="btn s" data-up="'+i+'" '+(i?'':'disabled')+' aria-label="উপরে">↑</button><button class="btn s" data-dn="'+i+'" '+(i<data.cards.length-1?'':'disabled')+' aria-label="নিচে">↓</button></div>'+
@@ -177,11 +179,12 @@ function showList(){
     save(nd,[],'Admin: Journey কার্ডের ক্রম বদল').then(function(ok){if(ok)showList()});
   }});
   document.getElementById('newc').onclick=function(){openCard(-1)};
+  app.querySelectorAll('[data-site]').forEach(function(b){b.onclick=showSite});
 }
 
 // ---------- editor ----------
 function openCard(i){
-  msg('');
+  msg('');mode='card';
   var c=i<0?{cat:'youth',when:{en:'',bn:''},title:{en:'',bn:''},paras:[],photos:[]}:clone(data.cards[i]);
   ed={i:i,c:c,paras:(c.paras||[]).map(function(p){return {en:toPlain(p.en),bn:pbn(p.bn),orig:p}}),photos:(c.photos||[]).slice(),layout:i<0,newPhotos:[]};
   renderEditor();savebar.classList.remove('hide');window.scrollTo(0,0);
@@ -334,22 +337,24 @@ async function onSave(){
 }
 var okMsg='';
 function blob64(b){return new Promise(function(r,j){var fr=new FileReader();fr.onload=function(){r(String(fr.result).split(',')[1])};fr.onerror=j;fr.readAsDataURL(b)})}
-async function save(nd,files,message){
+async function save(nd,files,message,key){
+  var isSite=key==='site',PATH=isSite?SFILE:FILE;
   busy=true;var sb=document.getElementById('saveb');sb.disabled=true;sb.textContent='সেভ হচ্ছে…';msg('সেভ হচ্ছে, ফোন বন্ধ কোরো না…','info');
   var R='/repos/'+OWNER+'/'+REPO;
   try{
     var blobs=[];
     for(var i=0;i<files.length;i++){var bl=await gh(R+'/git/blobs',{method:'POST',body:{content:await blob64(files[i].blob),encoding:'base64'}});blobs.push({path:files[i].path,mode:'100644',type:'blob',sha:bl.sha})}
     var json=JSON.stringify(nd,null,1)+'\n';
+    var want=isSite?siteSha:loadedSha;
     for(var tries=0;tries<3;tries++){
       var ref=await gh(R+'/git/ref/heads/'+BRANCH),head=ref.object.sha;
-      var cur=await gh(R+'/contents/'+FILE+'?ref='+head);
-      if(cur.sha!==loadedSha){await load();throw new Error('এর মধ্যে অন্য জায়গা থেকে কার্ডগুলো বদলেছে। নতুন তথ্য লোড করেছি, আবার একবার যোগ করে সেভ চাপো।')}
+      var cur=await gh(R+'/contents/'+PATH+'?ref='+head);
+      if(cur.sha!==want){await load();throw new Error('এর মধ্যে অন্য জায়গা থেকে তথ্য বদলেছে। নতুন তথ্য লোড করেছি, আবার একবার বদলে সেভ চাপো।')}
       var cm=await gh(R+'/git/commits/'+head);
-      var tree=await gh(R+'/git/trees',{method:'POST',body:{base_tree:cm.tree.sha,tree:blobs.concat([{path:FILE,mode:'100644',type:'blob',content:json}])}});
+      var tree=await gh(R+'/git/trees',{method:'POST',body:{base_tree:cm.tree.sha,tree:blobs.concat([{path:PATH,mode:'100644',type:'blob',content:json}])}});
       var nc=await gh(R+'/git/commits',{method:'POST',body:{message:message,tree:tree.sha,parents:[head]}});
       try{await gh(R+'/git/refs/heads/'+BRANCH,{method:'PATCH',body:{sha:nc.sha,force:false}})}catch(e){if(e.status===422)continue;throw e}
-      data=nd;var nj=await gh(R+'/contents/'+FILE+'?ref='+nc.sha);loadedSha=nj.sha;
+      var nj=await gh(R+'/contents/'+PATH+'?ref='+nc.sha);if(isSite){site=nd;siteSha=nj.sha}else{data=nd;loadedSha=nj.sha}
       okMsg='সেভ হয়েছে ✓ সাইটে উঠছে… (২-৩ মিনিট)';watch(nc.sha);
       busy=false;sb.disabled=false;sb.textContent='সেভ করো';msg(okMsg,'ok');return true;
     }
@@ -365,8 +370,61 @@ async function watch(sha){
     }catch(e){}
   }
 }
-document.getElementById('saveb').onclick=onSave;
-document.getElementById('back').onclick=function(){if(ed&&(ed.photos.some(function(p){return p._blob})||(f('pnbn')&&(f('pnbn').value||f('ptbn').value)))&&!confirm('সেভ না করে ফিরে যাবে?'))return;msg('');showList()};
+
+// ---------- site-wide info (data/site.json) ----------
+var ICONS=[['fb','Facebook'],['ig','Instagram'],['in','LinkedIn'],['gh','GitHub'],['x','X / Twitter'],['tg','Telegram'],['wa','WhatsApp'],['yt','YouTube'],['tt','TikTok'],['tw','Twitch'],['code','কোড / ডেভেলপার'],['mail','ইমেইল'],['web','ওয়েবসাইট']];
+var sd=null;
+function showSite(){
+  msg('');mode='site';sd=clone(site);renderSite();savebar.classList.remove('hide');window.scrollTo(0,0);
+}
+function inp(id,lab,val,type,ph){return '<label for="'+id+'">'+lab+'</label><input type="'+(type||'text')+'" id="'+id+'" value="'+h(val==null?'':val)+'"'+(ph?' placeholder="'+h(ph)+'"':'')+(type==='number'?' inputmode="numeric" min="0"':'')+'>'}
+function renderSite(){
+  var C=sd.contact,N=sd.numbers,A=sd.about||{};A.location=A.location||{};A.studies=A.studies||{};
+  var html='<div class="gl"><h1>সাইটের তথ্য</h1><p class="mu">যা বদলাবে, সেভ চাপলে ২-৩ মিনিটে পুরো সাইটে (বাংলা পাতাসহ) বদলে যাবে।</p></div>';
+  html+='<div class="gl"><h2>📞 যোগাযোগ</h2>'+inp('cwa','WhatsApp নাম্বার',C.whatsapp,'tel','+880 1XXX-XXXXXX')+inp('cph','কল করার নাম্বার',C.phone,'tel')+inp('cem','ইমেইল',C.email,'email')+'</div>';
+  html+='<div class="gl"><h2>📊 ফলোয়ার ও সংখ্যা</h2><p class="mu">ফলোয়ার হাজারে লেখো: ২৯৩ হাজার হলে 293 (সাইটে দেখাবে 293K+)।</p><div class="two">'+
+    '<div>'+inp('nfp','ফেসবুক প্রোফাইল ফলোয়ার (হাজার)',N.fb_profile,'number')+'</div><div>'+inp('nfg','ফেসবুক পেজ ফলোয়ার (হাজার)',N.fb_page,'number')+'</div>'+
+    '<div>'+inp('nbh','Blood Hood পেজ ফলোয়ার (হাজার)',N.bloodhood,'number')+'</div><div>'+inp('nro','নেতৃত্বের দায়িত্ব (কয়টা)',N.roles,'number')+'</div>'+
+    '<div>'+inp('nve','প্রতিষ্ঠিত উদ্যোগ (কয়টা)',N.ventures,'number')+'</div><div>'+inp('fpu','ফেসবুক পেজের লিংক',sd.fb_page_url,'url')+'</div></div></div>';
+  html+='<div class="gl"><h2>🙋 আমার সম্পর্কে</h2><div class="two"><div>'+inp('lbn','কোথায় থাকো (বাংলা)',A.location.bn)+'</div><div>'+inp('len','Based in (English)',A.location.en)+'</div>'+
+    '<div>'+inp('sbn','পড়াশোনা (বাংলা)',A.studies.bn)+'</div><div>'+inp('sen','Studies (English)',A.studies.en)+'</div></div></div>';
+  html+='<div class="gl"><h2>🔗 সোশ্যাল লিংক</h2><p class="mu">"নিচেও দেখাও" টিক দিলে পাতার একদম নিচেও আইকন দেখাবে।</p>';
+  sd.social.forEach(function(x,k){
+    var op=ICONS.map(function(i){return '<option value="'+i[0]+'"'+(i[0]===x.icon?' selected':'')+'>'+i[1]+'</option>'}).join('');
+    html+='<div class="para"><div class="two"><div><label for="sn'+k+'">নাম</label><input type="text" id="sn'+k+'" data-sk="'+k+'" data-f="name" value="'+h(x.name)+'"></div><div><label for="si'+k+'">আইকন</label><select id="si'+k+'" data-sk="'+k+'" data-f="icon">'+op+'</select></div></div>'+
+      '<label for="su'+k+'">লিংক</label><input type="url" id="su'+k+'" data-sk="'+k+'" data-f="url" value="'+h(x.url)+'">'+
+      '<label class="chk"><input type="checkbox" data-sk="'+k+'" data-f="footer"'+(x.footer?' checked':'')+'> নিচেও দেখাও</label>'+
+      '<div class="row" style="margin-top:.5rem"><button class="btn s" type="button" data-su="'+k+'" '+(k?'':'disabled')+'>↑</button><button class="btn s" type="button" data-sdn="'+k+'" '+(k<sd.social.length-1?'':'disabled')+'>↓</button><button class="btn s d" type="button" data-sx="'+k+'">মুছে দাও</button></div></div>';
+  });
+  html+='<button class="btn s" type="button" id="adds">+ নতুন লিংক</button></div>';
+  app.innerHTML=html;
+  var keep=function(){readSite()};
+  app.querySelectorAll('[data-su],[data-sdn]').forEach(function(b){b.onclick=function(){keep();var k=+(b.dataset.su||b.dataset.sdn),j=b.dataset.su!=null?k-1:k+1,t=sd.social[k];sd.social[k]=sd.social[j];sd.social[j]=t;renderSite()}});
+  app.querySelectorAll('[data-sx]').forEach(function(b){b.onclick=function(){if(confirm('এই লিংকটা মুছবে?')){keep();sd.social.splice(+b.dataset.sx,1);renderSite()}}});
+  f('adds').onclick=function(){keep();sd.social.push({name:'',url:'',icon:'web',footer:false});renderSite();var l=app.querySelectorAll('[data-f="name"]');l[l.length-1].focus()};
+}
+function readSite(){
+  var v=function(id){return f(id).value.trim()};
+  sd.contact={whatsapp:v('cwa'),phone:v('cph'),email:v('cem')};
+  var n=function(id){var x=parseInt(v(id).replace(/[^\d]/g,''),10);return isNaN(x)?0:x};
+  sd.numbers={fb_profile:n('nfp'),fb_page:n('nfg'),bloodhood:n('nbh'),roles:n('nro'),ventures:n('nve')};
+  sd.fb_page_url=v('fpu');
+  sd.about={location:{en:v('len')||v('lbn'),bn:v('lbn')||v('len')},studies:{en:v('sen')||v('sbn'),bn:v('sbn')||v('sen')}};
+  app.querySelectorAll('[data-sk]').forEach(function(e){var x=sd.social[+e.dataset.sk];if(!x)return;x[e.dataset.f]=e.type==='checkbox'?e.checked:e.value.trim()});
+}
+function url(u){u=(u||'').trim();if(u&&!/^https?:\/\//i.test(u))u='https://'+u;return u}
+async function saveSite(){
+  if(busy)return;readSite();
+  var C=sd.contact,dg=function(t){return t.replace(/\D/g,'').length};
+  if(dg(C.whatsapp)<10||dg(C.phone)<10){msg('নাম্বার ঠিক করে লেখো (দেশের কোডসহ, যেমন +880 1XXX-XXXXXX)।','err');return}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(C.email)){msg('ইমেইল ঠিক করে লেখো।','err');return}
+  sd.fb_page_url=url(sd.fb_page_url);
+  sd.social=sd.social.filter(function(x){return x.url}).map(function(x){var o={name:x.name||'Link',url:url(x.url),icon:x.icon||'web',footer:!!x.footer};return o});
+  var ok=await save(sd,[],'Admin: সাইটের তথ্য আপডেট','site');
+  if(ok){var m=okMsg;showSite();msg(m,'ok')}
+}
+document.getElementById('saveb').onclick=function(){mode==='site'?saveSite():onSave()};
+document.getElementById('back').onclick=function(){if(mode==='site'){msg('');showList();return}if(ed&&(ed.photos.some(function(p){return p._blob})||(f('pnbn')&&(f('pnbn').value||f('ptbn').value)))&&!confirm('সেভ না করে ফিরে যাবে?'))return;msg('');showList()};
 start();
 })();
 </script>

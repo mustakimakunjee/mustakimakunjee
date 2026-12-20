@@ -35,6 +35,52 @@ const END = '      <!-- journey:end -->';
 const a = s.indexOf(START), b = s.indexOf(END);
 if (a < 0 || b < a) throw new Error('journey markers missing in index.html');
 s = s.slice(0, a + START.length) + renderJourney(JSON.parse(rd('data/journey.json'))) + s.slice(b);
+// ---------- site-wide info (contact, socials, numbers) from data/site.json ----------
+const site = JSON.parse(rd('data/site.json'));
+{
+  const C = site.contact, N = site.numbers, A = site.about || {};
+  const digits = (t) => String(t || '').replace(/\D/g, '');
+  const esc = (t) => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  const fb = (site.social.find((x) => x.icon === 'fb') || {}).url || '';
+  const href = { facebook: fb, fb_page: site.fb_page_url };
+  const txt = {
+    whatsapp: [C.whatsapp], phone: [C.phone], email: [C.email],
+    fb_profile_k: [N.fb_profile + 'K+'],
+    location: [A.location?.en, A.location?.bn], studies: [A.studies?.en, A.studies?.bn],
+    faq_contact: [`WhatsApp: ${C.whatsapp}, call: ${C.phone}, email: ${C.email}. You can also send a message with the form at the bottom of this page.`,
+      `WhatsApp: ${C.whatsapp}, কল: ${C.phone}, ইমেইল: ${C.email}। এই পেজের নিচের ফর্ম থেকেও সরাসরি বার্তা পাঠাতে পারেন।`],
+  };
+  // links that point at the WhatsApp number, the phone and the email, wherever they are (HTML, form script, schema)
+  s = s.replace(/https:\/\/wa\.me\/\d+/g, 'https://wa.me/' + digits(C.whatsapp))
+    .replace(/tel:\+?\d+/g, 'tel:+' + digits(C.phone))
+    .replace(/mailto:[^'"?\s<]+@[^'"?\s<]+/g, 'mailto:' + C.email);
+  // <x data-sh="key" href="...">  -> href from site.json
+  s = s.replace(/(<a\b[^>]*?\sdata-sh="(\w+)"[^>]*?\shref=")[^"]*"/g, (m, pre, k) => pre + esc(href[k] ?? '') + '"');
+  // <span class="cnt" data-sn="key" data-to="N">N</span>  -> number from site.json
+  s = s.replace(/(<span\b[^>]*?\sdata-sn="(\w+)"[^>]*?\sdata-to=")\d+("[^>]*>)\d+</g, (m, pre, k, mid) => `${pre}${N[k]}${mid}${N[k]}<`);
+  // <x data-st="key" [data-bn="..."]>text</x>  -> text (and Bangla) from site.json
+  s = s.replace(/<(\w+)(\b[^>]*?\sdata-st="(\w+)"[^>]*)>([^<]*)<\/\1>/g, (m, tag, attrs, k) => {
+    const v = txt[k]; if (!v || v[0] == null) return m;
+    if (v[1] != null) attrs = attrs.replace(/\sdata-bn="[^"]*"/, ` data-bn="${esc(v[1])}"`);
+    return `<${tag}${attrs}>${esc(v[0])}</${tag}>`;
+  });
+  // social icon rows (About box: all; footer: the ones marked footer)
+  const icons = (list, ind) => list.map((x) => `${ind}<a href="${esc(x.url)}" target="_blank" rel="noopener me" aria-label="Mustakim Akunjee on ${esc(x.name)}"><svg><use href="#i-${x.icon || 'web'}"/></svg></a>\n`).join('');
+  s = s.replace(/(<div class="socials">\n)[\s\S]*?(\s*<\/div>)/, (m, a, b) => a + icons(site.social, '          ') + b.replace(/^\n/, ''));
+  s = s.replace(/(<div class="socials ft-soc">\n)[\s\S]*?(\s*<\/div>)/, (m, a, b) => a + icons(site.social.filter((x) => x.footer), '          ') + b.replace(/^\n/, ''));
+  // schema.org data
+  s = s.replace(/(<script type="application\/ld\+json">\n)([\s\S]*?)(\n<\/script>)/, (m, a, j, b) => {
+    const ld = JSON.parse(j);
+    for (const x of ld['@graph'] || [ld]) {
+      if (x['@type'] === 'Person') {
+        x.email = 'mailto:' + C.email; x.telephone = '+' + digits(C.phone);
+        x.sameAs = [...new Set([...site.social.map((y) => y.url), site.fb_page_url, ...(site.same_as_extra || [])].filter(Boolean))];
+      }
+      if (x['@type'] === 'FAQPage') for (const q of x.mainEntity || []) if (/contact/i.test(q.name)) q.acceptedAnswer.text = txt.faq_contact[0];
+    }
+    return a + JSON.stringify(ld) + b;
+  });
+}
 // keep the "last updated" date that Google reads current
 s = s.replace(/"dateModified":"[\d-]+"/, `"dateModified":"${today}"`);
 wr('index.html', s);
