@@ -351,7 +351,14 @@ textarea{min-height:8.5rem;resize:vertical}
 @media(max-width:900px){.cbox{grid-template-columns:1fr}}
 
 footer{padding:2.5rem 0 3rem}
-footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;color:var(--mu2);font-size:.9rem;border-top:1px solid var(--stroke);padding-top:2rem}
+footer .wrap{color:var(--mu2);font-size:.9rem;border-top:1px solid var(--stroke);padding-top:2.2rem}
+.ft-top{display:flex;justify-content:space-between;align-items:center;gap:1.6rem 2.5rem;flex-wrap:wrap}
+.ft-brand p{margin-top:.55rem;color:var(--mu);font-size:.92rem}
+.ft-links{display:flex;flex-wrap:wrap;gap:.5rem 1.4rem}
+.ft-links a{color:var(--mu);font-weight:600;transition:color .3s}
+.ft-links a:hover{color:#fff}
+.ft-bot{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.8rem;padding-top:1.4rem;border-top:1px solid var(--stroke)}
+@media(max-width:600px){.ft-top{flex-direction:column;align-items:flex-start}}
 footer .logo{color:#fff}
 .totop{width:2.8rem;height:2.8rem;border-radius:14px;display:grid;place-items:center;background:var(--glass);border:1px solid var(--stroke);transition:all .3s}
 .totop:hover{background:var(--grad)}
@@ -703,9 +710,30 @@ footer .logo{color:#fff}
 
 <footer>
   <div class="wrap">
-    <a class="logo" href="#top"><em><img src="/assets/logo.svg" alt="" width="36" height="36"></em><span>Mustakim Akunjee</span></a>
-    <span data-bn="© ২০২৬ মুস্তাকিম আকুঞ্জী · খুলনা, বাংলাদেশ">© ২০২৬ মুস্তাকিম আকুঞ্জী · খুলনা, বাংলাদেশ</span>
-    <a class="totop" href="#top" aria-label="Back to top"><svg><use href="#i-arrow"/></svg></a>
+    <div class="ft-top">
+      <div class="ft-brand">
+        <a class="logo" href="#top"><em><img src="/assets/logo.svg" alt="" width="36" height="36"></em><span>Mustakim Akunjee</span></a>
+        <p data-bn="উদ্যোক্তা · যুব সংগঠক · মানবাধিকার কর্মী">উদ্যোক্তা · যুব সংগঠক · মানবাধিকার কর্মী</p>
+      </div>
+      <nav class="ft-links" aria-label="Footer">
+        <a href="#about" data-bn="পরিচয়">পরিচয়</a>
+        <a href="#roles" data-bn="দায়িত্ব">দায়িত্ব</a>
+        <a href="#journey" data-bn="যাত্রা">যাত্রা</a>
+        <a href="#gallery" data-bn="গ্যালারি">গ্যালারি</a>
+        <a href="#contact" data-bn="যোগাযোগ">যোগাযোগ</a>
+      </nav>
+      <div class="socials ft-soc">
+          <a href="https://www.facebook.com/momo.akunjee" target="_blank" rel="noopener me" aria-label="Mustakim Akunjee on Facebook"><svg><use href="#i-fb"/></svg></a>
+          <a href="https://instagram.com/mustakimakunjee" target="_blank" rel="noopener me" aria-label="Mustakim Akunjee on Instagram"><svg><use href="#i-ig"/></svg></a>
+          <a href="https://www.linkedin.com/in/mustakimakunjee" target="_blank" rel="noopener me" aria-label="Mustakim Akunjee on LinkedIn"><svg><use href="#i-in"/></svg></a>
+          <a href="https://github.com/mustakimakunjee" target="_blank" rel="noopener me" aria-label="Mustakim Akunjee on GitHub"><svg><use href="#i-gh"/></svg></a>
+          <a href="https://twitter.com/mustakimakunjee" target="_blank" rel="noopener me" aria-label="Mustakim Akunjee on X"><svg><use href="#i-x"/></svg></a>
+      </div>
+    </div>
+    <div class="ft-bot">
+      <span data-bn="© ২০২৬ মুস্তাকিম আকুঞ্জী">© ২০২৬ মুস্তাকিম আকুঞ্জী</span>
+      <a class="totop" href="#top" aria-label="Back to top"><svg><use href="#i-arrow"/></svg></a>
+    </div>
   </div>
 </footer>
 
