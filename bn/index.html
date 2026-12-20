@@ -610,9 +610,10 @@ footer .logo{color:#fff}
           <button class="c2 r2" data-full="/assets/img/vbd-kr-tree-2.webp"><img src="/assets/img/vbd-kr-tree-2-s.webp" alt="Mustakim Akunjee at the VBD Khulna District fingerprint tree" loading="lazy"></button>
           <button class="c3 r2" data-full="/assets/img/vbd-kr-shawl.webp"><img src="/assets/img/vbd-kr-shawl-s.webp" alt="Mustakim Akunjee being given a shawl at VBD Khulna District Reunion 2026" loading="lazy"></button>
           <button class="c3 r2" data-full="/assets/img/vbd-kr-speech.webp"><img src="/assets/img/vbd-kr-speech-s.webp" alt="Mustakim Akunjee speaking at VBD Khulna District Reunion 2026" loading="lazy"></button>
-          <button class="c4 r2" data-full="/assets/img/vbd-kr-sign.webp"><img src="/assets/img/vbd-kr-sign-s.webp" alt="Mustakim Akunjee signing at the registration desk, VBD Khulna District Reunion 2026" loading="lazy"></button>
-          <button class="c2 r2" data-full="/assets/img/yis-2.webp"><img src="/assets/img/yis-2-s.webp" alt="Mustakim Akunjee at Youth Impact Summit 2026, Volunteer for Bangladesh" loading="lazy"></button>
-          <button class="c4 r2" data-full="/assets/img/yis-1.webp"><img src="/assets/img/yis-1-s.webp" alt="Mustakim Akunjee at the Youth Impact Summit 2026, Barishal" loading="lazy"></button>
+          <button class="c6 r2" data-full="/assets/img/vbd-kr-sign.webp"><img src="/assets/img/vbd-kr-sign-s.webp" alt="Mustakim Akunjee signing at the registration desk, VBD Khulna District Reunion 2026" loading="lazy"></button>
+          <button class="c2 r2 more" data-full="/assets/img/vbd-kr-tree.webp"><img src="/assets/img/vbd-kr-tree-s.webp" alt="Mustakim Akunjee adding a fingerprint to the VBD Khulna District tree" loading="lazy"></button>
+          <button class="c2 r2 more" data-full="/assets/img/yis-2.webp"><img src="/assets/img/yis-2-s.webp" alt="Mustakim Akunjee at Youth Impact Summit 2026, Volunteer for Bangladesh" loading="lazy"></button>
+          <button class="c4 r2 more" data-full="/assets/img/yis-1.webp"><img src="/assets/img/yis-1-s.webp" alt="Mustakim Akunjee at the Youth Impact Summit 2026, Barishal" loading="lazy"></button>
         </div>
       </div></article>
       <article class="ev rv" data-cat="esports"><span class="dot"></span><div class="gl">
@@ -756,7 +757,7 @@ if(fine&&!reduce){
 
 q('.filters button').forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f;q('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});q('.ev').forEach(function(s){var on=f==='all'||s.dataset.cat===f;s.classList.toggle('off',!on);if(on)s.classList.add('in')})})});
 
-q('.mos').forEach(function(m){var b=q('[data-full]',m);if(b.length>6){for(var i=6;i<b.length;i++)b[i].classList.add('more');b[5].setAttribute('data-more','+'+(b.length-6))}});
+q('.mos').forEach(function(m){var b=q('[data-full]',m);b.forEach(function(x,i){if(i>=6)x.classList.add('more')});var v=b.filter(function(x){return !x.classList.contains('more')}),h=b.length-v.length;if(h&&v.length)v[v.length-1].setAttribute('data-more','+'+h)});
 var lb=d.getElementById('lb'),li=lb.querySelector('img'),lc=lb.querySelector('figcaption'),cn=d.getElementById('lbc'),list=[],idx=0,lastF=null;
 function show(i){idx=(i+list.length)%list.length;var b=list[idx],im=b.querySelector('img');li.src=b.dataset.full;li.alt=im.alt;lc.textContent=im.alt;cn.textContent=(idx+1)+' / '+list.length}
 function open(b){var m=b.closest('.mos');list=q('[data-full]').filter(function(x){return x.offsetParent!==null||(m&&m.contains(x))});lastF=b;show(list.indexOf(b));lb.classList.add('on');d.body.style.overflow='hidden';lb.querySelector('.x').focus()}
