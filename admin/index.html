@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#070A1C">
+<title>Admin · Mustakim Akunjee</title>
+<link rel="icon" href="/assets/favicon.svg?v=2" type="image/svg+xml">
+<style>
+@font-face{font-family:"Plus Jakarta Sans";font-weight:400;font-display:swap;src:url(/assets/fonts/jakarta-400.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-weight:700;font-display:swap;src:url(/assets/fonts/jakarta-700.woff2) format("woff2")}
+@font-face{font-family:"Plus Jakarta Sans";font-weight:800;font-display:swap;src:url(/assets/fonts/jakarta-800.woff2) format("woff2")}
+@font-face{font-family:"Hind Siliguri";font-weight:400;font-display:swap;src:url(/assets/fonts/hind-400.woff2) format("woff2");unicode-range:U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
+@font-face{font-family:"Hind Siliguri";font-weight:600;font-display:swap;src:url(/assets/fonts/hind-600.woff2) format("woff2");unicode-range:U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
+@font-face{font-family:"Hind Siliguri";font-weight:700;font-display:swap;src:url(/assets/fonts/hind-700.woff2) format("woff2");unicode-range:U+0964-0965,U+0980-09FE,U+200C-200D,U+25CC}
+:root{--bg:#070A1C;--bg2:#0B1030;--tx:#F4F5FF;--mu:#A3A9CC;--mu2:#6F76A3;--vio:#8B5CF6;--pink:#EC4899;--cyan:#22D3EE;--red:#F87171;--ok:#34D399;
+--grad:linear-gradient(120deg,#4F7CFF 0%,#8B5CF6 45%,#EC4899 100%);--glass:rgba(255,255,255,.055);--stroke:rgba(255,255,255,.12)}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--tx);font-family:"Hind Siliguri","Plus Jakarta Sans",system-ui,sans-serif;font-size:1.05rem;line-height:1.55;min-height:100vh;
+background-image:radial-gradient(60vw 60vw at -10% -10%,rgba(59,91,255,.35),transparent 60%),radial-gradient(50vw 50vw at 110% 20%,rgba(139,92,246,.28),transparent 60%),radial-gradient(40vw 40vw at 40% 110%,rgba(236,72,153,.2),transparent 60%);background-attachment:fixed}
+button,input,select,textarea{font:inherit;color:inherit}
+a{color:#A78BFA}
+.wrap{width:min(760px,100% - 1.5rem);margin:0 auto;padding:1rem 0 7rem}
+header{display:flex;align-items:center;gap:.7rem;padding:.9rem 0 1.2rem}
+header img{width:40px;height:40px;border-radius:11px}
+header b{font-family:"Plus Jakarta Sans";font-weight:800;font-size:1.15rem;flex:1}
+.gl{background:var(--glass);border:1px solid var(--stroke);border-radius:22px;padding:1.1rem;margin-bottom:1rem;backdrop-filter:blur(14px)}
+h1{font-size:1.5rem;font-weight:700;margin-bottom:.4rem}
+h2{font-size:1.15rem;font-weight:700;margin-bottom:.7rem}
+p.mu,.mu{color:var(--mu);font-size:.95rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border:0;border-radius:14px;padding:.75rem 1.1rem;font-weight:700;cursor:pointer;background:var(--glass);border:1px solid var(--stroke);text-decoration:none;color:var(--tx)}
+.btn.p{background:var(--grad);border:0;color:#fff}
+.btn.d{background:rgba(248,113,113,.12);border-color:rgba(248,113,113,.4);color:#FCA5A5}
+.btn.s{padding:.45rem .8rem;font-size:.9rem;border-radius:11px}
+.btn:disabled{opacity:.5;cursor:default}
+.wide{width:100%}
+label{display:block;font-size:.88rem;color:var(--mu);margin:.75rem 0 .3rem;font-weight:600}
+input[type=text],input[type=url],input[type=date],select,textarea{width:100%;background:rgba(7,10,28,.6);border:1px solid var(--stroke);border-radius:12px;padding:.65rem .8rem;font-size:1rem}
+textarea{min-height:5.5rem;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--vio);border-color:transparent}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+@media(max-width:560px){.two{grid-template-columns:1fr}}
+.code{font-family:"Plus Jakarta Sans";font-size:2.2rem;font-weight:800;letter-spacing:.12em;text-align:center;padding:.8rem;border-radius:16px;background:rgba(7,10,28,.6);border:1px dashed var(--vio);margin:.8rem 0;user-select:all}
+.steps{padding-left:1.3rem;color:var(--mu)}.steps li{margin:.3rem 0}
+.card{display:flex;gap:.8rem;align-items:center}
+.card img,.card .ph{width:64px;height:64px;border-radius:14px;object-fit:cover;background:var(--bg2);flex:none}
+.card .t{flex:1;min-width:0}.card .t b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.card .ord{display:flex;flex-direction:column;gap:.3rem}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem}
+.pho{position:relative;border-radius:14px;overflow:hidden;background:var(--bg2);aspect-ratio:1}
+.pho img{width:100%;height:100%;object-fit:cover}
+.pho.hid img{opacity:.35}
+.pho .n{position:absolute;top:.3rem;left:.3rem;background:rgba(7,10,28,.75);border-radius:8px;padding:0 .4rem;font-size:.8rem;font-weight:700}
+.pho .tag{position:absolute;top:.3rem;right:.3rem;background:rgba(7,10,28,.75);border-radius:8px;padding:0 .4rem;font-size:.75rem}
+.pho .tag.new{background:var(--vio)}
+.pho .bar{position:absolute;left:0;right:0;bottom:0;display:flex;justify-content:space-between;background:rgba(7,10,28,.78)}
+.pho .bar button{flex:1;border:0;background:none;padding:.45rem 0;cursor:pointer;font-size:1rem}
+.para{border-left:3px solid var(--vio);padding-left:.7rem;margin:.9rem 0}
+.row{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.chk{display:flex;gap:.5rem;align-items:center;margin-top:.7rem;color:var(--mu);font-size:.95rem}
+.chk input{width:1.2rem;height:1.2rem;accent-color:var(--vio)}
+.save{position:fixed;left:0;right:0;bottom:0;padding:.8rem max(.75rem,env(safe-area-inset-left)) calc(.8rem + env(safe-area-inset-bottom));background:rgba(7,10,28,.9);backdrop-filter:blur(12px);border-top:1px solid var(--stroke);display:flex;gap:.6rem;justify-content:center}
+.save .btn{flex:1;max-width:380px}
+.msg{padding:.8rem 1rem;border-radius:14px;margin-bottom:1rem;font-weight:600}
+.msg.ok{background:rgba(52,211,153,.12);border:1px solid rgba(52,211,153,.4);color:#6EE7B7}
+.msg.err{background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.4);color:#FCA5A5}
+.msg.info{background:rgba(139,92,246,.14);border:1px solid rgba(139,92,246,.4);color:#C4B5FD}
+.hide{display:none!important}
+details summary{cursor:pointer;font-weight:700;font-size:1.1rem}
+details[open] summary{margin-bottom:.4rem}
+.fileb{position:relative;overflow:hidden}
+.fileb input{position:absolute;inset:0;opacity:0;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="/assets/logo.svg" alt=""><b>Admin</b><a class="btn s" href="/" target="_blank" rel="noopener">সাইট দেখো</a><button class="btn s hide" id="out" type="button">লগআউট</button></header>
+  <div id="msg"></div>
+  <main id="app"><div class="gl"><p class="mu">লোড হচ্ছে…</p></div></main>
+</div>
+<div class="save hide" id="savebar"><button class="btn" type="button" id="back">← ফিরে যাও</button><button class="btn p" type="button" id="saveb">সেভ করো</button></div>
+<script>
+(function(){
+'use strict';
+var OWNER='mustakimakunjee',REPO='mustakimakunjee',BRANCH='main',FILE='data/journey.json',API='https://api.github.com';
+var CATS=[['rights','মানবাধিকার'],['youth','যুব ও নাগরিক'],['esports','ই-স্পোর্টস'],['community','সমাজ ও প্রকৃতি']];
+var app=document.getElementById('app'),msgEl=document.getElementById('msg'),savebar=document.getElementById('savebar');
+var token=localStorage.getItem('gh_token')||'',data=null,loadedSha=null,ed=null,busy=false;
+
+function h(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function msg(t,k){msgEl.innerHTML=t?'<div class="msg '+(k||'info')+'">'+t+'</div>':'';if(t)window.scrollTo({top:0,behavior:'smooth'})}
+function el(html){var d=document.createElement('div');d.innerHTML=html;return d.firstElementChild}
+function clone(o){return JSON.parse(JSON.stringify(o))}
+// site text <-> plain text with **bold**
+function unent(t){var d=document.createElement('textarea');d.innerHTML=t;return d.value}
+function toPlain(html){return unent(String(html||'').replace(/<strong>([\s\S]*?)<\/strong>/g,'**$1**').replace(/<[^>]+>/g,''))}
+function pbn(a){return toPlain(unent(a||''))}
+function bnv(html){return html.replace(/&/g,'&amp;')}
+function toHTML(plain){return h(String(plain||'').replace(/\s*\n\s*/g,' ').trim()).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>')}
+function b64(str){return btoa(unescape(encodeURIComponent(str)))}
+function unb64(s){return decodeURIComponent(escape(atob(s.replace(/\n/g,''))))}
+function imgURL(p,thumb){return '/assets/img/'+p.src+(thumb?'-s.':'.')+(p.ext||'webp')}
+function rawURL(p,thumb){return 'https://raw.githubusercontent.com/'+OWNER+'/'+REPO+'/'+BRANCH+imgURL(p,thumb)}
+window.__imgfb=function(i){if(i.dataset.fb)return;i.dataset.fb=1;i.src=i.dataset.raw};
+function thumbTag(p){return p._blob?'<img src="'+p._url+'" alt="">':'<img src="'+imgURL(p,1)+'" data-raw="'+rawURL(p,1)+'" onerror="__imgfb(this)" alt="">'}
+
+async function gh(path,opt){
+  opt=opt||{};
+  var r=await fetch(API+path,{method:opt.method||'GET',headers:{Authorization:'Bearer '+token,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:opt.body?JSON.stringify(opt.body):undefined,cache:'no-store'});
+  if(r.status===401){logout();throw new Error('লগইনের মেয়াদ শেষ, আবার লগইন করো');}
+  var j=r.status===204?{}:await r.json().catch(function(){return {}});
+  if(!r.ok){var e=new Error(j.message||('GitHub error '+r.status));e.status=r.status;throw e}
+  return j;
+}
+
+// ---------- login (GitHub device flow) ----------
+function logout(){localStorage.removeItem('gh_token');token='';document.getElementById('out').classList.add('hide');savebar.classList.add('hide');showLogin()}
+document.getElementById('out').onclick=function(){if(confirm('লগআউট করবে?'))logout()};
+function showLogin(){
+  app.innerHTML='<div class="gl"><h1>লগইন</h1><p class="mu">তোমার GitHub অ্যাকাউন্ট দিয়ে একবার লগইন করলেই এই ফোনে লগইন থাকবে।</p><br><button class="btn p wide" id="lg" type="button">GitHub দিয়ে লগইন</button></div>';
+  document.getElementById('lg').onclick=startLogin;
+}
+async function post(step,extra){var r=await fetch('/api/gh-login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.assign({step:step},extra||{}))});return r.json()}
+async function startLogin(){
+  msg('');var b=document.getElementById('lg');b.disabled=true;b.textContent='একটু দাঁড়াও…';
+  var j;try{j=await post('start')}catch(e){j={}}
+  if(!j.user_code){b.disabled=false;b.textContent='GitHub দিয়ে লগইন';msg('লগইন শুরু করা গেল না। একটু পরে আবার চাপো।'+(j.error_description?' ('+h(j.error_description)+')':''),'err');return}
+  app.innerHTML='<div class="gl"><h1>এই কোডটা GitHub-এ দাও</h1><div class="code">'+h(j.user_code)+'</div>'+
+    '<ol class="steps"><li>নিচের বেগুনি বোতাম চাপো (কোড নিজে থেকে কপি হবে)।</li><li>GitHub পাতায় কোডটা পেস্ট করে <b>Continue</b> চাপো।</li><li><b>Authorize</b> চাপো, তারপর এই পাতায় ফিরে আসো।</li></ol><br>'+
+    '<a class="btn p wide" id="go" href="'+h(j.verification_uri)+'" target="_blank" rel="noopener">কোড কপি করে GitHub খোলো</a><p class="mu" id="wait" style="margin-top:.8rem;text-align:center">অপেক্ষা করছি…</p></div>';
+  document.getElementById('go').onclick=function(){try{navigator.clipboard.writeText(j.user_code)}catch(e){}};
+  var iv=(j.interval||5)*1000,until=Date.now()+(j.expires_in||900)*1000;
+  (async function poll(){
+    while(Date.now()<until){
+      await new Promise(function(r){setTimeout(r,iv)});
+      var p;try{p=await post('poll',{device_code:j.device_code})}catch(e){continue}
+      if(p.access_token){token=p.access_token;localStorage.setItem('gh_token',token);start();return}
+      if(p.error==='slow_down'){iv+=5000;continue}
+      if(p.error==='authorization_pending')continue;
+      msg(p.error==='access_denied'?'লগইন বাতিল হয়েছে। আবার চেষ্টা করো।':'লগইন হয়নি। আবার চেষ্টা করো।','err');showLogin();return;
+    }
+    msg('কোডের সময় শেষ। আবার লগইন চাপো।','err');showLogin();
+  })();
+}
+
+// ---------- load ----------
+async function load(){
+  var j=await gh('/repos/'+OWNER+'/'+REPO+'/contents/'+FILE+'?ref='+BRANCH);
+  data=JSON.parse(unb64(j.content));loadedSha=j.sha;
+}
+async function start(){
+  if(!token){showLogin();return}
+  try{
+    var u=await gh('/user');
+    if(String(u.login).toLowerCase()!==OWNER){msg('এই GitHub অ্যাকাউন্টে ('+h(u.login)+') সাইট বদলানোর অনুমতি নেই।','err');logout();return}
+    document.getElementById('out').classList.remove('hide');
+    await load();showList();
+  }catch(e){msg(h(e.message),'err');if(!token)showLogin()}
+}
+
+// ---------- list ----------
+function catName(c){for(var i=0;i<CATS.length;i++)if(CATS[i][0]===c)return CATS[i][1];return c}
+function showList(){
+  ed=null;savebar.classList.add('hide');
+  var html='<div class="gl"><h1>Journey কার্ড</h1><p class="mu">কার্ডে চাপলে নতুন প্রোগ্রাম, লেখা আর ছবি যোগ করতে পারবে। ↑↓ দিয়ে সাইটে কার্ডের ক্রম বদলাও।</p></div>';
+  data.cards.forEach(function(c,i){
+    var p=(c.photos||[]).filter(function(x){return !x.hide})[0]||(c.photos||[])[0];
+    html+='<div class="gl card"><div class="ord"><button class="btn s" data-up="'+i+'" '+(i?'':'disabled')+' aria-label="উপরে">↑</button><button class="btn s" data-dn="'+i+'" '+(i<data.cards.length-1?'':'disabled')+' aria-label="নিচে">↓</button></div>'+
+      (p?thumbTag(p):'<span class="ph"></span>')+'<div class="t" data-open="'+i+'"><b>'+h(c.title.bn?pbn(c.title.bn):toPlain(c.title.en))+'</b><span class="mu">'+h(catName(c.cat))+' · '+(c.photos||[]).length+'টা ছবি</span></div><button class="btn s p" data-open="'+i+'">খোলো</button></div>';
+  });
+  html+='<button class="btn p wide" id="newc" type="button">+ নতুন কার্ড (নতুন সংগঠন)</button>';
+  app.innerHTML=html;
+  app.querySelectorAll('[data-open]').forEach(function(b){b.onclick=function(){openCard(+b.dataset.open)}});
+  app.querySelectorAll('[data-up],[data-dn]').forEach(function(b){b.onclick=function(){
+    var i=+(b.dataset.up||b.dataset.dn),j=b.dataset.up!=null?i-1:i+1,nd=clone(data);var t=nd.cards[i];nd.cards[i]=nd.cards[j];nd.cards[j]=t;
+    save(nd,[],'Admin: Journey কার্ডের ক্রম বদল').then(function(ok){if(ok)showList()});
+  }});
+  document.getElementById('newc').onclick=function(){openCard(-1)};
+}
+
+// ---------- editor ----------
+function openCard(i){
+  msg('');
+  var c=i<0?{cat:'youth',when:{en:'',bn:''},title:{en:'',bn:''},paras:[],photos:[]}:clone(data.cards[i]);
+  ed={i:i,c:c,paras:(c.paras||[]).map(function(p){return {en:toPlain(p.en),bn:pbn(p.bn),orig:p}}),photos:(c.photos||[]).slice(),layout:i<0,newPhotos:[]};
+  renderEditor();savebar.classList.remove('hide');window.scrollTo(0,0);
+}
+function f(id){return document.getElementById(id)}
+function renderEditor(){
+  var c=ed.c,isNew=ed.i<0;
+  var html='<div class="gl"><h1>'+(isNew?'নতুন কার্ড':h(c.title.bn?pbn(c.title.bn):toPlain(c.title.en)))+'</h1><p class="mu">'+(isNew?'নিচে কার্ডের নাম আর প্রথম প্রোগ্রাম দাও।':'এই সংগঠনের নতুন প্রোগ্রাম নিচে যোগ করো।')+' ইংরেজি ঘর খালি রাখলে বাংলাটাই দুই পাতায় দেখাবে।</p></div>';
+  // new program
+  html+='<details class="gl" open><summary>➕ নতুন প্রোগ্রাম যোগ করো</summary>'+
+    '<div class="two"><div><label for="pnbn">প্রোগ্রামের নাম (বাংলা)</label><input type="text" id="pnbn" placeholder="যেমন: বিজয় দিবস র‍্যালি ২০২৬"></div><div><label for="pnen">Program name (English)</label><input type="text" id="pnen" placeholder="e.g. Victory Day Rally 2026"></div></div>'+
+    '<div class="two"><div><label for="pdate">তারিখ</label><input type="date" id="pdate"></div><div><label for="pplbn">জায়গা (বাংলা)</label><input type="text" id="pplbn" placeholder="যেমন: খুলনা"></div></div>'+
+    '<label for="pplen">Place (English)</label><input type="text" id="pplen" placeholder="e.g. Khulna">'+
+    '<label for="ptbn">কী করেছো (বাংলা)</label><textarea id="ptbn" placeholder="দুই-এক লাইনে লেখো"></textarea>'+
+    '<label for="pten">What you did (English)</label><textarea id="pten"></textarea>'+
+    '<label>এই প্রোগ্রামের ছবি</label><span class="btn fileb wide">📷 ছবি বেছে নাও<input type="file" id="pfiles" accept="image/*" multiple></span>'+
+    '<label class="chk"><input type="checkbox" id="pfront" checked> নতুন ছবি কার্ডের শুরুতে দেখাও</label></details>';
+  // photos
+  var vis=ed.photos.filter(function(p){return !p.hide}).length;
+  html+='<div class="gl"><h2>ছবি ('+ed.photos.length+'টা, দেখাচ্ছে '+vis+'টা)</h2><p class="mu">প্রথম ৬টা পর্যন্ত কার্ডে দেখায়, বাকিগুলো শেষ ছবির "+N" চাপলে খোলে। 👁 দিয়ে দেখানো/লুকানো, ◀ ▶ দিয়ে জায়গা বদল, ✕ দিয়ে কার্ড থেকে সরাও।</p><br><div class="photos">';
+  ed.photos.forEach(function(p,k){
+    html+='<div class="pho'+(p.hide?' hid':'')+'">'+thumbTag(p)+'<span class="n">'+(k+1)+'</span>'+(p._blob?'<span class="tag new">নতুন</span>':p.hide?'<span class="tag">লুকানো</span>':'')+
+      '<div class="bar"><button type="button" data-pl="'+k+'" aria-label="আগে">◀</button><button type="button" data-ph="'+k+'" aria-label="দেখাও বা লুকাও">👁</button><button type="button" data-pr="'+k+'" aria-label="পরে">▶</button><button type="button" data-px="'+k+'" aria-label="সরাও">✕</button></div></div>';
+  });
+  html+='</div></div>';
+  // paragraphs
+  html+='<details class="gl"'+(ed.i<0?'':'')+'><summary>✏️ কার্ডের লেখা ('+ed.paras.length+'টা অংশ)</summary><p class="mu">**দুই তারার মাঝে** লিখলে মোটা হবে।</p>';
+  ed.paras.forEach(function(p,k){
+    html+='<div class="para"><label for="pb'+k+'">অংশ '+(k+1)+' (বাংলা)</label><textarea id="pb'+k+'" data-k="'+k+'" data-l="bn">'+h(p.bn)+'</textarea><label for="pe'+k+'">Part '+(k+1)+' (English)</label><textarea id="pe'+k+'" data-k="'+k+'" data-l="en">'+h(p.en)+'</textarea><div class="row" style="margin-top:.5rem"><button class="btn s d" type="button" data-rmp="'+k+'">এই অংশ মুছে দাও</button></div></div>';
+  });
+  html+='<button class="btn s" type="button" id="addp">+ নতুন অংশ</button></details>';
+  // card info
+  var cats=CATS.map(function(x){return '<option value="'+x[0]+'"'+(x[0]===c.cat?' selected':'')+'>'+x[1]+'</option>'}).join('');
+  var lk=c.link||{};
+  html+='<details class="gl"'+(isNew?' open':'')+'><summary>⚙️ কার্ডের নাম ও তথ্য</summary>'+
+    '<div class="two"><div><label for="tbn">কার্ডের নাম (বাংলা)</label><input type="text" id="tbn" value="'+h(pbn(c.title.bn))+'" placeholder="যেমন: স্বপ্নচূড়া যুব সংগঠন"></div><div><label for="ten">Card title (English)</label><input type="text" id="ten" value="'+h(toPlain(c.title.en))+'"></div></div>'+
+    '<div class="two"><div><label for="wbn">উপরের ছোট লেখা (বাংলা)</label><input type="text" id="wbn" value="'+h(pbn(c.when.bn))+'" placeholder="যেমন: যুব সংগঠন · খুলনা"></div><div><label for="wen">Small label (English)</label><input type="text" id="wen" value="'+h(toPlain(c.when.en))+'"></div></div>'+
+    '<label for="cat">কোন ফিল্টারে দেখাবে</label><select id="cat">'+cats+'</select>'+
+    '<div class="two"><div><label for="lurl">লিংক (ফেসবুক পেজ বা ওয়েবসাইট, না থাকলে খালি)</label><input type="url" id="lurl" value="'+h(lk.url||'')+'" placeholder="https://"></div><div><label for="llab">লিংকের লেখা</label><input type="text" id="llab" value="'+h(toPlain(lk.label||''))+'"></div></div>'+
+    (isNew?'':'<br><button class="btn d" type="button" id="delc">এই কার্ড সাইট থেকে সরাও</button>')+'</details>';
+  app.innerHTML=html;
+  // keep typed text of paragraphs
+  app.querySelectorAll('textarea[data-k]').forEach(function(t){t.oninput=function(){ed.paras[+t.dataset.k][t.dataset.l]=t.value}});
+  app.querySelectorAll('[data-rmp]').forEach(function(b){b.onclick=function(){if(confirm('এই অংশটা মুছবে?')){keepInfo();ed.paras.splice(+b.dataset.rmp,1);renderEditor()}}});
+  f('addp').onclick=function(){keepInfo();ed.paras.push({en:'',bn:''});renderEditor();var d=app.querySelectorAll('details')[1];d.open=true};
+  f('pfiles').onchange=function(){addFiles(this.files)};
+  app.querySelectorAll('[data-pl],[data-pr]').forEach(function(b){b.onclick=function(){var k=+(b.dataset.pl||b.dataset.pr),j=b.dataset.pl!=null?k-1:k+1;if(j<0||j>=ed.photos.length)return;keepInfo();var t=ed.photos[k];ed.photos[k]=ed.photos[j];ed.photos[j]=t;ed.layout=true;renderEditor()}});
+  app.querySelectorAll('[data-ph]').forEach(function(b){b.onclick=function(){var p=ed.photos[+b.dataset.ph];if(p.hide&&ed.photos.filter(function(x){return !x.hide}).length>=6){alert('৬টার বেশি ছবি দেখানো যায় না। আগে অন্য একটা লুকাও (👁)।');return}keepInfo();p.hide=!p.hide;ed.layout=true;renderEditor()}});
+  app.querySelectorAll('[data-px]').forEach(function(b){b.onclick=function(){if(confirm('ছবিটা কার্ড থেকে সরাবে?')){keepInfo();ed.photos.splice(+b.dataset.px,1);ed.layout=true;renderEditor()}}});
+  if(f('delc'))f('delc').onclick=function(){if(confirm('পুরো কার্ডটা সাইট থেকে সরাবে? (ছবির ফাইল থেকে যাবে)')){var nd=clone(data);nd.cards.splice(ed.i,1);save(nd,[],'Admin: Journey কার্ড সরানো').then(function(ok){if(ok)showList()})}};
+  if(ed.prog)restoreProg();
+}
+var PROG=['pnbn','pnen','pdate','pplbn','pplen','ptbn','pten'];
+function keepInfo(){
+  ed.prog={};PROG.forEach(function(id){ed.prog[id]=f(id).value});ed.prog.front=f('pfront').checked;
+  ['tbn','ten','wbn','wen','cat','lurl','llab'].forEach(function(id){ed.prog[id]=f(id).value});
+}
+function restoreProg(){var p=ed.prog;PROG.concat(['tbn','ten','wbn','wen','cat','lurl','llab']).forEach(function(id){if(p[id]!=null)f(id).value=p[id]});f('pfront').checked=p.front!==false;ed.prog=null}
+
+// ---------- images ----------
+async function bitmap(file){try{return await createImageBitmap(file,{imageOrientation:'from-image'})}catch(e){return await createImageBitmap(file)}}
+function toBlob(cv,type,q){return new Promise(function(r){cv.toBlob(r,type,q)})}
+async function encode(bmp,edge,q){
+  var s=Math.min(1,edge/Math.max(bmp.width,bmp.height)),w=Math.round(bmp.width*s),hh=Math.round(bmp.height*s);
+  var cv=document.createElement('canvas');cv.width=w;cv.height=hh;var cx=cv.getContext('2d');cx.imageSmoothingQuality='high';cx.drawImage(bmp,0,0,w,hh);
+  var b=await toBlob(cv,'image/webp',q);if(b&&b.type==='image/webp')return {blob:b,ext:'webp'};
+  return {blob:await toBlob(cv,'image/jpeg',q),ext:'jpg'};
+}
+async function addFiles(files){
+  if(!files||!files.length)return;keepInfo();
+  msg('ছবি তৈরি হচ্ছে…','info');
+  var front=f('pfront').checked,added=[],bad=0;
+  for(var i=0;i<files.length;i++){
+    try{
+      var bmp=await bitmap(files[i]);
+      var full=await encode(bmp,1600,.82),th=await encode(bmp,720,.8);
+      added.push({_blob:full.blob,_thumb:th.blob,_url:URL.createObjectURL(th.blob),ext:full.ext==='webp'?undefined:full.ext,r:Math.round(bmp.width/bmp.height*100)/100,w:3,hide:false});
+    }catch(e){bad++}
+  }
+  ed.photos=front?added.concat(ed.photos):ed.photos.concat(added);
+  ed.layout=true;limitSix(front?null:added);
+  msg(bad?bad+'টা ছবি খোলা যায়নি (HEIC হলে JPG করে দাও)।':'','err');
+  renderEditor();
+}
+// max 6 visible: hide extra ones from the end (or the new ones when added at the end)
+function limitSix(){
+  var vis=ed.photos.filter(function(p){return !p.hide});
+  for(var k=vis.length-1;vis.length>6&&k>=0;k--){vis[k].hide=true;vis.splice(k,1)}
+}
+// neat rows of 6 columns: portrait 2 + landscape 4, two alike 3 + 3, an odd last one full width (or 2+2+2)
+function layout(photos){
+  var v=photos.filter(function(p){return !p.hide}),port=function(p){return (p.r||1)<.9};
+  var i=0;
+  while(i<v.length){
+    var left=v.length-i;
+    if(left===1){v[i].w=6;i++;continue}
+    if(left===3&&(port(v[i])+port(v[i+1])+port(v[i+2]))>=2){v[i].w=v[i+1].w=v[i+2].w=2;i+=3;continue}
+    var a=v[i],b=v[i+1];
+    if(port(a)&&!port(b)){a.w=2;b.w=4}else if(!port(a)&&port(b)){a.w=4;b.w=2}else{a.w=3;b.w=3}
+    i+=2;
+  }
+  photos.forEach(function(p){if(p.hide&&!p.w)p.w=3});
+}
+
+// ---------- build data from the form & save ----------
+var MB=['জানুয়ারি','ফেব্রুয়ারি','মার্চ','এপ্রিল','মে','জুন','জুলাই','আগস্ট','সেপ্টেম্বর','অক্টোবর','নভেম্বর','ডিসেম্বর'],ME=['January','February','March','April','May','June','July','August','September','October','November','December'];
+function bnNum(n){return String(n).replace(/\d/g,function(d){return '০১২৩৪৫৬৭৮৯'[d]})}
+function slug(t){var s=String(t||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'').slice(0,24).replace(/-+$/,'');return s||'card'}
+function pick(a,b){a=(a||'').trim();b=(b||'').trim();return [a||b,b||a]}
+async function onSave(){
+  if(busy)return;keepInfo();var p=ed.prog;ed.prog=p;
+  var c=ed.c,t=pick(p.tbn,p.ten),w=pick(p.wbn,p.wen);
+  if(!t[0]){msg('কার্ডের নাম দাও (⚙️ কার্ডের নাম ও তথ্য)।','err');return}
+  c.title={en:toHTML(t[1])};if(p.tbn.trim()&&p.tbn.trim()!==p.ten.trim())c.title.bn=bnv(toHTML(t[0]));
+  c.when={en:toHTML(w[1])};if(p.wbn.trim()&&p.wbn.trim()!==p.wen.trim())c.when.bn=bnv(toHTML(w[0]));
+  c.cat=p.cat;
+  if(p.lurl.trim()){var u=p.lurl.trim();if(!/^https?:\/\//i.test(u))u='https://'+u;c.link={url:h(u),icon:/facebook\.com|fb\.com/i.test(u)?'fb':'web',label:toHTML(p.llab.trim()||t[1])}}else delete c.link;
+  // paragraphs: keep unchanged ones exactly as they were
+  c.paras=ed.paras.filter(function(x){return (x.en||'').trim()||(x.bn||'').trim()}).map(function(x){
+    if(x.orig&&x.en===toPlain(x.orig.en)&&x.bn===pbn(x.orig.bn))return x.orig;
+    var v=pick(x.bn,x.en),o={en:toHTML(v[1])};if(x.bn.trim())o.bn=bnv(toHTML(v[0]));return o;
+  });
+  // new program paragraph
+  var nm=pick(p.pnbn,p.pnen),pl=pick(p.pplbn,p.pplen),tx=pick(p.ptbn,p.pten),prog='';
+  if(nm[0]||tx[0]){
+    var dt=p.pdate?new Date(p.pdate+'T00:00:00'):null;
+    var dEn=dt?dt.getDate()+' '+ME[dt.getMonth()]+' '+dt.getFullYear():'',dBn=dt?bnNum(dt.getDate())+' '+MB[dt.getMonth()]+' '+bnNum(dt.getFullYear()):'';
+    var mk=function(name,d,place,text){var x=[d,place].filter(Boolean).join(', '),s='';if(name)s='**'+name+'**'+(x?' ('+x+')':'');else if(x)s=x;if(text)s+=(s?': ':'')+text;return s};
+    var en=mk(nm[1],dEn,pl[1],tx[1]),bn=mk(nm[0],dBn,pl[0],tx[0]);
+    var o={en:toHTML(en)};if(p.pnbn.trim()||p.ptbn.trim()||p.pplbn.trim())o.bn=bnv(toHTML(bn));
+    c.paras.push(o);prog=nm[1]||nm[0];
+  }
+  // photos
+  var stamp=new Date().toISOString().slice(2,10).replace(/-/g,''),base=slug(c.anchor||toPlain(c.title.en)),files=[];
+  var alt0='Mustakim Akunjee'+(prog?' at '+prog:' – '+toPlain(c.title.en));
+  ed.photos.forEach(function(ph){
+    if(ph._blob){
+      ph.src=base+'-'+stamp+'-'+Math.random().toString(36).slice(2,7);ph.alt=h(alt0);
+      files.push({path:'assets/img/'+ph.src+'.'+(ph.ext||'webp'),blob:ph._blob},{path:'assets/img/'+ph.src+'-s.'+(ph.ext||'webp'),blob:ph._thumb});
+    }
+  });
+  if(ed.layout)layout(ed.photos);
+  c.photos=ed.photos.map(function(ph){var o={src:ph.src,w:ph.w||3,hide:!!ph.hide,alt:ph.alt||h(alt0),r:ph.r||1};if(ph.ext)o.ext=ph.ext;return o});
+  var nd=clone(data);if(ed.i<0)nd.cards.push(c);else nd.cards[ed.i]=c;
+  var what=ed.i<0?'নতুন কার্ড '+toPlain(c.title.en):(prog?'নতুন প্রোগ্রাম '+prog:'কার্ড আপডেট '+toPlain(c.title.en));
+  var ok=await save(nd,files,'Admin: '+what+(files.length?' ('+files.length/2+' ছবি)':''));
+  if(ok){ed.i=ed.i<0?data.cards.length-1:ed.i;openCard(ed.i);msg(okMsg,'ok')}
+}
+var okMsg='';
+function blob64(b){return new Promise(function(r,j){var fr=new FileReader();fr.onload=function(){r(String(fr.result).split(',')[1])};fr.onerror=j;fr.readAsDataURL(b)})}
+async function save(nd,files,message){
+  busy=true;var sb=document.getElementById('saveb');sb.disabled=true;sb.textContent='সেভ হচ্ছে…';msg('সেভ হচ্ছে, ফোন বন্ধ কোরো না…','info');
+  var R='/repos/'+OWNER+'/'+REPO;
+  try{
+    var blobs=[];
+    for(var i=0;i<files.length;i++){var bl=await gh(R+'/git/blobs',{method:'POST',body:{content:await blob64(files[i].blob),encoding:'base64'}});blobs.push({path:files[i].path,mode:'100644',type:'blob',sha:bl.sha})}
+    var json=JSON.stringify(nd,null,1)+'\n';
+    for(var tries=0;tries<3;tries++){
+      var ref=await gh(R+'/git/ref/heads/'+BRANCH),head=ref.object.sha;
+      var cur=await gh(R+'/contents/'+FILE+'?ref='+head);
+      if(cur.sha!==loadedSha){await load();throw new Error('এর মধ্যে অন্য জায়গা থেকে কার্ডগুলো বদলেছে। নতুন তথ্য লোড করেছি, আবার একবার যোগ করে সেভ চাপো।')}
+      var cm=await gh(R+'/git/commits/'+head);
+      var tree=await gh(R+'/git/trees',{method:'POST',body:{base_tree:cm.tree.sha,tree:blobs.concat([{path:FILE,mode:'100644',type:'blob',content:json}])}});
+      var nc=await gh(R+'/git/commits',{method:'POST',body:{message:message,tree:tree.sha,parents:[head]}});
+      try{await gh(R+'/git/refs/heads/'+BRANCH,{method:'PATCH',body:{sha:nc.sha,force:false}})}catch(e){if(e.status===422)continue;throw e}
+      data=nd;var nj=await gh(R+'/contents/'+FILE+'?ref='+nc.sha);loadedSha=nj.sha;
+      okMsg='সেভ হয়েছে ✓ সাইটে উঠছে… (২-৩ মিনিট)';watch(nc.sha);
+      busy=false;sb.disabled=false;sb.textContent='সেভ করো';msg(okMsg,'ok');return true;
+    }
+    throw new Error('সেভ হয়নি, আবার চাপো।');
+  }catch(e){busy=false;sb.disabled=false;sb.textContent='সেভ করো';msg(h(e.message),'err');return false}
+}
+async function watch(sha){
+  for(var i=0;i<40;i++){
+    await new Promise(function(r){setTimeout(r,10000)});
+    try{var s=await gh('/repos/'+OWNER+'/'+REPO+'/commits/'+sha+'/status');
+      if(s.state==='success'){okMsg='সাইটে লাইভ হয়েছে ✓ <a href="/#journey" target="_blank" rel="noopener">দেখো</a>';if(!busy)msg(okMsg,'ok');return}
+      if(s.state==='failure'||s.state==='error'){okMsg='সেভ হয়েছে, কিন্তু সাইটে উঠতে সমস্যা হয়েছে। Claude-কে জানাও।';if(!busy)msg(okMsg,'err');return}
+    }catch(e){}
+  }
+}
+document.getElementById('saveb').onclick=onSave;
+document.getElementById('back').onclick=function(){if(ed&&(ed.photos.some(function(p){return p._blob})||(f('pnbn')&&(f('pnbn').value||f('ptbn').value)))&&!confirm('সেভ না করে ফিরে যাবে?'))return;msg('');showList()};
+start();
+})();
+</script>
+</body>
+</html>

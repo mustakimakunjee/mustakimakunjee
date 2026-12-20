@@ -1,0 +1,284 @@
+{
+ "cards": [
+  {
+   "cat": "rights",
+   "when": {
+    "en": "Human rights · Khulna",
+    "bn": "মানবাধিকার · খুলনা"
+   },
+   "title": {
+    "en": "Standing up for human rights",
+    "bn": "মানবাধিকারের পক্ষে"
+   },
+   "paras": [
+    {
+     "en": "As General Secretary of the Khulna Regional Committee of Search Human Rights Society Bangladesh, I help people who've been wronged reach legal support, and spread awareness of their rights.",
+     "bn": "সার্চ মানবাধিকার সোসাইটি বাংলাদেশের খুলনা আঞ্চলিক কমিটির সাধারণ সম্পাদক হিসেবে নিপীড়িত মানুষকে আইনি সহায়তা পর্যন্ত পৌঁছে দেওয়া আর অধিকার নিয়ে সচেতনতা ছড়ানোর কাজ করি।"
+    },
+    {
+     "en": "<strong>International Human Rights Day 2026</strong>: marked the day with fellow members of Search Human Rights Society Bangladesh.",
+     "bn": "<strong>আন্তর্জাতিক মানবাধিকার দিবস ২০২৬</strong>: সার্চ মানবাধিকার সোসাইটি বাংলাদেশের সহকর্মীদের সাথে দিবসটি পালন করেছি।"
+    }
+   ],
+   "photos": [
+    {
+     "src": "hrd-group",
+     "w": 4,
+     "hide": false,
+     "alt": "Mustakim Akunjee with Search Human Rights Society Bangladesh members on International Human Rights Day 2026",
+     "r": 1.32
+    },
+    {
+     "src": "hrd-solo",
+     "w": 2,
+     "hide": false,
+     "alt": "Mustakim Akunjee in a Search Human Rights Society Bangladesh shirt on International Human Rights Day 2026",
+     "r": 0.9
+    },
+    {
+     "src": "hrd-selfie",
+     "w": 3,
+     "hide": false,
+     "alt": "Selfie of Mustakim Akunjee with fellow members on International Human Rights Day 2026",
+     "r": 1.46
+    },
+    {
+     "src": "hr-group",
+     "w": 3,
+     "hide": false,
+     "alt": "Search Human Rights Society Khulna committee with Mustakim Akunjee",
+     "r": 1.33
+    },
+    {
+     "src": "hr-crest",
+     "w": 2,
+     "hide": false,
+     "alt": "Mustakim Akunjee receiving a crest at a Search Human Rights Society event",
+     "r": 0.56
+    },
+    {
+     "src": "hr-garland",
+     "w": 4,
+     "hide": false,
+     "alt": "Mustakim Akunjee welcoming a guest at the Search Human Rights Society office",
+     "r": 1.78
+    },
+    {
+     "src": "hr-card",
+     "w": 2,
+     "hide": true,
+     "alt": "Mustakim Akunjee with Search Human Rights Society Bangladesh",
+     "r": 0.56
+    }
+   ]
+  },
+  {
+   "anchor": "vbd",
+   "cat": "youth",
+   "when": {
+    "en": "Khulna · Barishal",
+    "bn": "খুলনা · বরিশাল"
+   },
+   "title": {
+    "en": "Volunteer for Bangladesh"
+   },
+   "paras": [
+    {
+     "en": "As General Secretary of the Batiaghata Upazila Board, I work with young volunteers from across the region.",
+     "bn": "বটিয়াঘাটা উপজেলা বোর্ডের সাধারণ সম্পাদক হিসেবে সারা অঞ্চলের তরুণ স্বেচ্ছাসেবকদের সাথে কাজ করি।"
+    },
+    {
+     "en": "<strong>VBD Khulna District Reunion 2026</strong> (December 2026): received a crest and a shawl, spoke to the volunteers, and left my fingerprint on the VBD Khulna District tree.",
+     "bn": "<strong>VBD খুলনা জেলা রিইউনিয়ন ২০২৬</strong> (ডিসেম্বর ২০২৬): ক্রেস্ট আর উত্তরীয় দিয়ে সম্মাননা পেয়েছি, স্বেচ্ছাসেবকদের সামনে কথা বলেছি, আর VBD খুলনা জেলার গাছে নিজের আঙুলের ছাপ রেখেছি।"
+    },
+    {
+     "en": "<strong>Youth Impact Summit 2026</strong>, Barishal: with young volunteers from across the region at Volunteer for Bangladesh's Barishal District summit.",
+     "bn": "<strong>ইয়ুথ ইমপ্যাক্ট সামিট ২০২৬</strong>, বরিশাল: Volunteer for Bangladesh-এর বরিশাল জেলার আয়োজনে সারা অঞ্চলের তরুণ স্বেচ্ছাসেবকদের সাথে।"
+    }
+   ],
+   "link": {
+    "url": "https://www.facebook.com/VolunteerforBangladesh",
+    "icon": "fb",
+    "label": "Volunteer for Bangladesh"
+   },
+   "photos": [
+    {
+     "src": "vbd-kr-crest",
+     "w": 4,
+     "hide": false,
+     "alt": "Mustakim Akunjee receiving a crest at VBD Khulna District Reunion 2026, Volunteer for Bangladesh",
+     "r": 1.5
+    },
+    {
+     "src": "vbd-kr-tree-2",
+     "w": 2,
+     "hide": false,
+     "alt": "Mustakim Akunjee at the VBD Khulna District fingerprint tree",
+     "r": 0.75
+    },
+    {
+     "src": "vbd-kr-shawl",
+     "w": 3,
+     "hide": false,
+     "alt": "Mustakim Akunjee being given a shawl at VBD Khulna District Reunion 2026",
+     "r": 1.5
+    },
+    {
+     "src": "vbd-kr-speech",
+     "w": 3,
+     "hide": false,
+     "alt": "Mustakim Akunjee speaking at VBD Khulna District Reunion 2026",
+     "r": 1.5
+    },
+    {
+     "src": "vbd-kr-sign",
+     "w": 6,
+     "hide": false,
+     "alt": "Mustakim Akunjee signing at the registration desk, VBD Khulna District Reunion 2026",
+     "r": 1.5
+    },
+    {
+     "src": "vbd-kr-fingerprint",
+     "w": 2,
+     "hide": true,
+     "alt": "Mustakim Akunjee adding a fingerprint to the VBD Khulna District tree",
+     "r": 0.75
+    },
+    {
+     "src": "yis-2",
+     "w": 2,
+     "hide": true,
+     "alt": "Mustakim Akunjee at Youth Impact Summit 2026, Volunteer for Bangladesh",
+     "r": 0.8
+    },
+    {
+     "src": "yis-1",
+     "w": 4,
+     "hide": true,
+     "alt": "Mustakim Akunjee at the Youth Impact Summit 2026, Barishal",
+     "r": 1.25
+    }
+   ]
+  },
+  {
+   "cat": "youth",
+   "when": {
+    "en": "January 2026 · Khulna",
+    "bn": "জানুয়ারি ২০২৬ · খুলনা"
+   },
+   "title": {
+    "en": "Ekannor Jaagoron",
+    "bn": "একান্নর জাগরণ"
+   },
+   "paras": [
+    {
+     "en": "Civic and voter education training: why voting matters, and how young people can have a say in what happens in their area.",
+     "bn": "নাগরিক ও ভোটার শিক্ষা বিষয়ক প্রশিক্ষণ: ভোট কেন জরুরি, আর তরুণেরা কীভাবে নিজের এলাকার সিদ্ধান্তে ভূমিকা রাখতে পারে।"
+    }
+   ],
+   "photos": [
+    {
+     "src": "ej-cert",
+     "w": 3,
+     "hide": false,
+     "alt": "Mustakim Akunjee receiving the Ekannor Jaagoron training certificate",
+     "r": 1.33
+    },
+    {
+     "src": "ej-session",
+     "w": 3,
+     "hide": false,
+     "alt": "Group work during the civic education training",
+     "r": 1.33
+    },
+    {
+     "src": "ej-group",
+     "w": 6,
+     "hide": false,
+     "alt": "Participants of the Ekannor Jaagoron training in Khulna",
+     "r": 1.33
+    }
+   ]
+  },
+  {
+   "cat": "esports",
+   "when": {
+    "en": "Esports management 🎮",
+    "bn": "ই-স্পোর্টস ম্যানেজমেন্ট 🎮"
+   },
+   "title": {
+    "en": "Organizing esports events",
+    "bn": "ই-স্পোর্টস ইভেন্ট আয়োজন"
+   },
+   "paras": [
+    {
+     "en": "I help organize esports tournaments and gaming events in different places: planning, coordinating teams and running things on the day. I work with the Khulna Division esports community.",
+     "bn": "বিভিন্ন জায়গায় ই-স্পোর্টস টুর্নামেন্ট আর গেমিং ইভেন্ট আয়োজনে সাহায্য করি: পরিকল্পনা, দল সামলানো আর ইভেন্টের দিনের ব্যবস্থাপনা। খুলনা বিভাগের ই-স্পোর্টস কমিউনিটির সাথে কাজ করি।"
+    }
+   ],
+   "photos": [
+    {
+     "src": "ff-trophy",
+     "w": 2,
+     "hide": false,
+     "alt": "Mustakim Akunjee at an esports event in Khulna",
+     "r": 0.67
+    },
+    {
+     "src": "ff-award",
+     "w": 4,
+     "hide": false,
+     "alt": "Mustakim Akunjee at an esports tournament prize-giving",
+     "r": 1.5
+    },
+    {
+     "src": "ff-crew",
+     "w": 3,
+     "hide": false,
+     "alt": "Esports event organizing crew",
+     "r": 1.78
+    },
+    {
+     "src": "ff-kd",
+     "w": 3,
+     "hide": false,
+     "alt": "Mustakim Akunjee with the Khulna Division esports community",
+     "r": 1.78
+    }
+   ]
+  },
+  {
+   "cat": "community",
+   "when": {
+    "en": "Service",
+    "bn": "সেবা"
+   },
+   "title": {
+    "en": "Scouting and planting trees",
+    "bn": "স্কাউট আর সবুজের কাজ"
+   },
+   "paras": [
+    {
+     "en": "Scouting taught me service and discipline. When there's a chance, I plant trees.",
+     "bn": "স্কাউটিং থেকে শিখেছি সেবা আর শৃঙ্খলা। সুযোগ পেলেই গাছ লাগাই।"
+    }
+   ],
+   "photos": [
+    {
+     "src": "scout",
+     "w": 3,
+     "hide": false,
+     "alt": "Mustakim Akunjee in scout uniform in Khulna",
+     "r": 0.75
+    },
+    {
+     "src": "tree",
+     "w": 3,
+     "hide": false,
+     "alt": "Mustakim Akunjee planting a sapling by the river",
+     "r": 0.75
+    }
+   ]
+  }
+ ]
+}
