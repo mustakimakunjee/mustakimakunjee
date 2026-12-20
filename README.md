@@ -93,3 +93,9 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:f97316,50:db2777,100:6d28d9&height=110&section=footer" alt="">
 
 <sub>This repository holds the source of mustakim.bro.bd (deployed on Vercel from `main`). After editing `index.html`, run `python3 build.py` to regenerate the Bangla page (`bn/index.html`) and `sitemap.xml`.</sub>
+
+## Journey cards and the admin page
+
+- Journey cards live in `data/journey.json`. `build.mjs` puts them into `index.html` (between the `journey:start` / `journey:end` markers), then builds `bn/index.html` and `sitemap.xml`. Vercel runs it on every deploy; run `node build.mjs` (or `python3 build.py`) locally after editing `index.html`.
+- Don't edit cards inside the markers by hand: edit `data/journey.json` or use `/admin`.
+- `/admin` signs in with GitHub (OAuth device flow through `api/gh-login.js`, no client secret) and commits the JSON plus resized webp photos (1600px full, 720px `-s` thumb) straight to `main`. A card shows at most 6 photos; the rest open from the "+N" tile. Removing a photo keeps its file, and new photos always get new file names (`/assets` is cached for 7 days).
