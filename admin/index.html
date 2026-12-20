@@ -83,10 +83,10 @@ details[open] summary{margin-bottom:.4rem}
 <script>
 (function(){
 'use strict';
-var OWNER='mustakimakunjee',REPO='mustakimakunjee',BRANCH='main',FILE='data/journey.json',SFILE='data/site.json',API='https://api.github.com';
+var OWNER='mustakimakunjee',REPO='mustakimakunjee',BRANCH='main',FILE='data/journey.json',SFILE='data/site.json',CFILE='data/content.json',API='https://api.github.com';
 var CATS=[['rights','মানবাধিকার'],['youth','যুব ও নাগরিক'],['esports','ই-স্পোর্টস'],['community','সমাজ ও প্রকৃতি']];
 var app=document.getElementById('app'),msgEl=document.getElementById('msg'),savebar=document.getElementById('savebar');
-var token=localStorage.getItem('gh_token')||'',data=null,loadedSha=null,site=null,siteSha=null,ed=null,mode='list',busy=false;
+var token=localStorage.getItem('gh_token')||'',data=null,loadedSha=null,site=null,siteSha=null,content=null,contentSha=null,ed=null,mode='list',busy=false;
 
 function h(t){return String(t==null?'':t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function msg(t,k){msgEl.innerHTML=t?'<div class="msg '+(k||'info')+'">'+t+'</div>':'';if(t)window.scrollTo({top:0,behavior:'smooth'})}
@@ -147,8 +147,8 @@ async function startLogin(){
 // ---------- load ----------
 async function load(){
   var R='/repos/'+OWNER+'/'+REPO+'/contents/';
-  var a=await Promise.all([gh(R+FILE+'?ref='+BRANCH),gh(R+SFILE+'?ref='+BRANCH)]);
-  data=JSON.parse(unb64(a[0].content));loadedSha=a[0].sha;site=JSON.parse(unb64(a[1].content));siteSha=a[1].sha;
+  var a=await Promise.all([gh(R+FILE+'?ref='+BRANCH),gh(R+SFILE+'?ref='+BRANCH),gh(R+CFILE+'?ref='+BRANCH)]);
+  data=JSON.parse(unb64(a[0].content));loadedSha=a[0].sha;site=JSON.parse(unb64(a[1].content));siteSha=a[1].sha;content=JSON.parse(unb64(a[2].content));contentSha=a[2].sha;
 }
 async function start(){
   if(!token){showLogin();return}
@@ -164,7 +164,9 @@ async function start(){
 function catName(c){for(var i=0;i<CATS.length;i++)if(CATS[i][0]===c)return CATS[i][1];return c}
 function showList(){
   ed=null;mode='list';savebar.classList.add('hide');
-  var html='<div class="gl card"><span class="ph" style="display:grid;place-items:center;font-size:1.8rem">⚙️</span><div class="t" data-site="1"><b>সাইটের তথ্য</b><span class="mu">নাম্বার, ইমেইল, সোশ্যাল লিংক, ফলোয়ার, সংখ্যা</span></div><button class="btn s p" data-site="1">খোলো</button></div>';
+  var MENU=[['site','⚙️','সাইটের তথ্য','নাম্বার, ইমেইল, সোশ্যাল লিংক, ফলোয়ার, সংখ্যা'],['texts','📝','সাইটের সব লেখা','প্রতিটা অংশের শিরোনাম, লেখা, বোতাম, প্রশ্ন-উত্তর'],['gallery','🖼️','গ্যালারি','ছবি যোগ, সরানো, ক্রম বদল'],['images','📷','অন্য ছবি','উপরের বড় ছবি, আমার সম্পর্কে, Blood Hood'],['links','🔗','বোতাম ও লিংক','ওয়েবসাইট, পেজের লিংক'],['typed','⌨️','টাইপ হওয়া পরিচয়','উপরে "আমি একজন…" অংশ'],['seo','🔎','Google ও শেয়ার','সার্চে আর শেয়ারে যে শিরোনাম দেখায়']];
+  var html='<div class="gl"><h1>কী বদলাবে?</h1></div>';
+  MENU.forEach(function(m){html+='<div class="gl card"><span class="ph" style="display:grid;place-items:center;font-size:1.8rem">'+m[1]+'</span><div class="t" data-menu="'+m[0]+'"><b>'+m[2]+'</b><span class="mu">'+m[3]+'</span></div><button class="btn s p" data-menu="'+m[0]+'">খোলো</button></div>'});
   html+='<div class="gl"><h1>Journey কার্ড</h1><p class="mu">কার্ডে চাপলে নতুন প্রোগ্রাম, লেখা আর ছবি যোগ করতে পারবে। ↑↓ দিয়ে সাইটে কার্ডের ক্রম বদলাও।</p></div>';
   data.cards.forEach(function(c,i){
     var p=(c.photos||[]).filter(function(x){return !x.hide})[0]||(c.photos||[])[0];
@@ -179,7 +181,7 @@ function showList(){
     save(nd,[],'Admin: Journey কার্ডের ক্রম বদল').then(function(ok){if(ok)showList()});
   }});
   document.getElementById('newc').onclick=function(){openCard(-1)};
-  app.querySelectorAll('[data-site]').forEach(function(b){b.onclick=showSite});
+  app.querySelectorAll('[data-menu]').forEach(function(b){b.onclick=function(){var k=b.dataset.menu;if(k==='site')showSite();else showContent(k)}});
 }
 
 // ---------- editor ----------
@@ -338,14 +340,14 @@ async function onSave(){
 var okMsg='';
 function blob64(b){return new Promise(function(r,j){var fr=new FileReader();fr.onload=function(){r(String(fr.result).split(',')[1])};fr.onerror=j;fr.readAsDataURL(b)})}
 async function save(nd,files,message,key){
-  var isSite=key==='site',PATH=isSite?SFILE:FILE;
+  var isSite=key==='site',isC=key==='content',PATH=isSite?SFILE:isC?CFILE:FILE;
   busy=true;var sb=document.getElementById('saveb');sb.disabled=true;sb.textContent='সেভ হচ্ছে…';msg('সেভ হচ্ছে, ফোন বন্ধ কোরো না…','info');
   var R='/repos/'+OWNER+'/'+REPO;
   try{
     var blobs=[];
     for(var i=0;i<files.length;i++){var bl=await gh(R+'/git/blobs',{method:'POST',body:{content:await blob64(files[i].blob),encoding:'base64'}});blobs.push({path:files[i].path,mode:'100644',type:'blob',sha:bl.sha})}
     var json=JSON.stringify(nd,null,1)+'\n';
-    var want=isSite?siteSha:loadedSha;
+    var want=isSite?siteSha:isC?contentSha:loadedSha;
     for(var tries=0;tries<3;tries++){
       var ref=await gh(R+'/git/ref/heads/'+BRANCH),head=ref.object.sha;
       var cur=await gh(R+'/contents/'+PATH+'?ref='+head);
@@ -354,7 +356,7 @@ async function save(nd,files,message,key){
       var tree=await gh(R+'/git/trees',{method:'POST',body:{base_tree:cm.tree.sha,tree:blobs.concat([{path:PATH,mode:'100644',type:'blob',content:json}])}});
       var nc=await gh(R+'/git/commits',{method:'POST',body:{message:message,tree:tree.sha,parents:[head]}});
       try{await gh(R+'/git/refs/heads/'+BRANCH,{method:'PATCH',body:{sha:nc.sha,force:false}})}catch(e){if(e.status===422)continue;throw e}
-      var nj=await gh(R+'/contents/'+PATH+'?ref='+nc.sha);if(isSite){site=nd;siteSha=nj.sha}else{data=nd;loadedSha=nj.sha}
+      var nj=await gh(R+'/contents/'+PATH+'?ref='+nc.sha);if(isSite){site=nd;siteSha=nj.sha}else if(isC){content=nd;contentSha=nj.sha}else{data=nd;loadedSha=nj.sha}
       okMsg='সেভ হয়েছে ✓ সাইটে উঠছে… (২-৩ মিনিট)';watch(nc.sha);
       busy=false;sb.disabled=false;sb.textContent='সেভ করো';msg(okMsg,'ok');return true;
     }
@@ -423,8 +425,87 @@ async function saveSite(){
   var ok=await save(sd,[],'Admin: সাইটের তথ্য আপডেট','site');
   if(ok){var m=okMsg;showSite();msg(m,'ok')}
 }
-document.getElementById('saveb').onclick=function(){mode==='site'?saveSite():onSave()};
-document.getElementById('back').onclick=function(){if(mode==='site'){msg('');showList();return}if(ed&&(ed.photos.some(function(p){return p._blob})||(f('pnbn')&&(f('pnbn').value||f('ptbn').value)))&&!confirm('সেভ না করে ফিরে যাবে?'))return;msg('');showList()};
+
+// ---------- page content (data/content.json) ----------
+var SECN={nav:'মেনু',hero:'শুরুর অংশ (উপরে)',about:'আমার সম্পর্কে',roles:'দায়িত্ব',services:'যা করি',bloodhood:'Blood Hood',journey:'Journey-র শিরোনাম ও ফিল্টার',gallery:'গ্যালারির শিরোনাম',faq:'প্রশ্ন ও উত্তর',contact:'যোগাযোগ',footer:'একদম নিচের অংশ',other:'অন্যান্য'};
+var TAGN={h2:'বড় শিরোনাম',h3:'শিরোনাম',h4:'শিরোনাম',p:'লেখা',div:'উত্তর',li:'তালিকার লাইন',summary:'প্রশ্ন',a:'মেনু / লিংকের লেখা',button:'বোতাম',small:'ছোট লেখা',span:'ছোট লেখা',b:'মোটা লেখা',strong:'মোটা লেখা'};
+var cv=null;
+function isRaw(x){return /<(?!\/?strong>|span class=["']gt["']>|\/span>)[^>]*>/.test(x||'')}
+function rPlain(x){return unent(String(x||'').replace(/<strong>([\s\S]*?)<\/strong>/g,'**$1**').replace(/<span class=["']gt["']>([\s\S]*?)<\/span>/g,'[[$1]]'))}
+function rHTML(t,bn){return h(String(t||'').replace(/\s*\n\s*/g,' ').trim()).replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\[\[(.+?)\]\]/g,bn?"<span class='gt'>$1</span>":'<span class="gt">$1</span>')}
+function attrEsc(x){return String(x).replace(/&/g,'&amp;').replace(/"/g,'&quot;')}
+function tview(t){var enRaw=isRaw(t.en),bnH=t.bn!=null?unent(t.bn):'',bnRaw=isRaw(bnH);return {en:enRaw?t.en:rPlain(t.en),bn:bnRaw?bnH:rPlain(bnH),enRaw:enRaw,bnRaw:bnRaw}}
+function showContent(k){msg('');mode='content';cv={k:k,c:clone(content),sec:null,files:[],orig:JSON.stringify(content)};renderContent();savebar.classList.remove('hide');window.scrollTo(0,0)}
+function cdirty(){if(!cv)return false;readC();return cv.files.length>0||JSON.stringify(cv.c)!==cv.orig}
+function renderContent(){
+  var c=cv.c,k=cv.k,html='';
+  if(k==='texts'&&!cv.sec){
+    html='<div class="gl"><h1>সাইটের সব লেখা</h1><p class="mu">কোন অংশের লেখা বদলাবে, বেছে নাও।</p></div>';
+    var secs=[];c.texts.forEach(function(t){if(secs.indexOf(t.sec)<0)secs.push(t.sec)});
+    secs.forEach(function(sn){var n=c.texts.filter(function(t){return t.sec===sn}).length;html+='<div class="gl card"><div class="t" data-sec="'+sn+'"><b>'+h(SECN[sn]||sn)+'</b><span class="mu">'+n+'টা লেখা</span></div><button class="btn s p" data-sec="'+sn+'">খোলো</button></div>'});
+    app.innerHTML=html;app.querySelectorAll('[data-sec]').forEach(function(b){b.onclick=function(){cv.sec=b.dataset.sec;renderContent();window.scrollTo(0,0)}});return;
+  }
+  if(k==='texts'){
+    html='<div class="gl"><h1>'+h(SECN[cv.sec]||cv.sec)+'</h1><p class="mu">**দুই তারার মাঝে** = মোটা লেখা, [[দুই বন্ধনীর মাঝে]] = রঙিন লেখা। ইংরেজি খালি রাখলে বাংলাটাই দুই পাতায় দেখাবে। সাইটে যে ক্রমে আছে, এখানেও সেই ক্রমে।</p></div>';
+    c.texts.forEach(function(t,i){if(t.sec!==cv.sec)return;var v=tview(t),lg=Math.max(v.en.length,v.bn.length)>70;
+      var fld=function(l,val,raw){return '<label for="t'+l+i+'">'+(l==='b'?'বাংলা':'English')+(raw?' (এখানে লিংক আছে, &lt;…&gt; অংশ যেমন আছে রাখো)':'')+'</label>'+(lg?'<textarea id="t'+l+i+'" data-ti="'+i+'" data-l="'+l+'">'+h(val)+'</textarea>':'<input type="text" id="t'+l+i+'" data-ti="'+i+'" data-l="'+l+'" value="'+h(val)+'">')};
+      html+='<div class="gl"><span class="mu">'+h(TAGN[t.tag]||'লেখা')+'</span>'+fld('b',v.bn,v.bnRaw)+fld('e',v.en,v.enRaw)+'</div>'});
+  }else if(k==='links'){
+    html='<div class="gl"><h1>বোতাম ও লিংক</h1><p class="mu">কোন বোতাম চাপলে কোথায় যাবে, সেটা এখানে বদলাও। বোতামের লেখা বদলাতে "সাইটের সব লেখা"-তে যাও।</p></div>';
+    c.links.forEach(function(x,i){html+='<div class="gl"><b>'+h(x.label)+'</b>'+inp('lu'+i,'লিংক',x.url,'url')+'</div>'});
+  }else if(k==='typed'){
+    html='<div class="gl"><h1>টাইপ হওয়া পরিচয়</h1><p class="mu">উপরে "আমি একজন …" এর পরে এগুলো একটার পর একটা টাইপ হয়ে দেখায়। প্রথমটা শুরুতেই দেখায়।</p></div>';
+    c.typed.bn.forEach(function(x,i){html+='<div class="gl"><div class="two"><div>'+inp('yb'+i,'বাংলা',x)+'</div><div>'+inp('ye'+i,'English (যেমন: a Web Developer)',c.typed.en[i])+'</div></div><div class="row" style="margin-top:.5rem"><button class="btn s" type="button" data-yu="'+i+'" '+(i?'':'disabled')+'>↑</button><button class="btn s d" type="button" data-yx="'+i+'">মুছে দাও</button></div></div>'});
+    html+='<button class="btn s" type="button" id="addy">+ নতুন পরিচয়</button>';
+  }else if(k==='seo'){
+    var S=c.seo,box=function(l,o){return '<div class="gl"><h2>'+(l==='bn'?'বাংলা পাতা':'ইংরেজি পাতা')+'</h2><label for="so'+l+'t">Google-এ শিরোনাম</label><textarea id="so'+l+'t" style="min-height:3.5rem">'+h(o.title)+'</textarea><label for="so'+l+'d">Google-এ নিচের ছোট বর্ণনা</label><textarea id="so'+l+'d">'+h(o.desc)+'</textarea><label for="so'+l+'s">ফেসবুক/মেসেঞ্জারে শেয়ার করলে যে লেখা দেখায়</label><textarea id="so'+l+'s">'+h(o.share)+'</textarea></div>'};
+    html='<div class="gl"><h1>Google ও শেয়ার</h1><p class="mu">শিরোনাম ৬০ অক্ষরের মধ্যে আর বর্ণনা ১৬০ অক্ষরের মধ্যে রাখলে Google-এ পুরোটা দেখায়। বদল Google-এ দেখাতে কয়েক দিন লাগতে পারে।</p></div>'+box('bn',S.bn)+box('en',S.en);
+  }else if(k==='images'){
+    html='<div class="gl"><h1>অন্য ছবি</h1><p class="mu">ছবিতে চাপ দিয়ে নতুন ছবি বেছে নাও, তারপর সেভ।</p></div>';
+    c.images.forEach(function(x,i){var pend=cv.files.filter(function(f){return f.img===i})[0];
+      html+='<div class="gl card"><img src="'+(pend?pend.url:x.src)+'" alt="" style="width:84px;height:84px"><div class="t"><b>'+h(x.label)+'</b><span class="mu">'+(pend?'নতুন ছবি (সেভ বাকি)':'এখনকার ছবি')+'</span></div><span class="btn s fileb">বদলাও<input type="file" accept="image/*" data-imgi="'+i+'"></span></div>'});
+  }else if(k==='gallery'){
+    html='<div class="gl"><h1>গ্যালারি ('+c.gallery.length+'টা ছবি)</h1><p class="mu">কম্পিউটারে এক সারিতে ৪টা ছবি বসে, তাই ৪, ৮, ১২টা হলে সারি সমান থাকে। ◀ ▶ দিয়ে জায়গা বদল, ✕ দিয়ে সরাও।</p>'+(c.gallery.length%4?'<p class="mu" style="color:#FBBF24">এখন শেষ সারিতে '+(c.gallery.length%4)+'টা ছবি থাকবে।</p>':'')+'<br><span class="btn fileb wide">📷 নতুন ছবি যোগ করো<input type="file" accept="image/*" multiple id="gadd"></span><label class="chk"><input type="checkbox" id="gfront" checked> নতুন ছবি শুরুতে দেখাও</label></div><div class="gl"><div class="photos">';
+    c.gallery.forEach(function(g,i){html+='<div class="pho">'+(g._url?'<img src="'+g._url+'" alt="">':thumbTag(g))+'<span class="n">'+(i+1)+'</span>'+(g._url?'<span class="tag new">নতুন</span>':'')+'<div class="bar"><button type="button" data-gl="'+i+'">◀</button><button type="button" data-gr="'+i+'">▶</button><button type="button" data-gx="'+i+'">✕</button></div></div>'});
+    html+='</div></div>';
+  }
+  app.innerHTML=html;
+  if(k==='typed'){app.querySelectorAll('[data-yu]').forEach(function(b){b.onclick=function(){readC();var i=+b.dataset.yu,T=cv.c.typed;[T.bn,T.en].forEach(function(a){var x=a[i];a[i]=a[i-1];a[i-1]=x});renderContent()}});
+    app.querySelectorAll('[data-yx]').forEach(function(b){b.onclick=function(){readC();var i=+b.dataset.yx;cv.c.typed.bn.splice(i,1);cv.c.typed.en.splice(i,1);renderContent()}});
+    f('addy').onclick=function(){readC();cv.c.typed.bn.push('');cv.c.typed.en.push('');renderContent()}}
+  if(k==='images')app.querySelectorAll('[data-imgi]').forEach(function(e){e.onchange=async function(){if(!e.files[0])return;readC();var i=+e.dataset.imgi;try{var p=await prep(e.files[0]);cv.files=cv.files.filter(function(x){return x.img!==i});p.img=i;cv.files.push(p);renderContent()}catch(er){msg('ছবিটা খোলা যায়নি (HEIC হলে JPG করে দাও)।','err')}}});
+  if(k==='gallery'){
+    f('gadd').onchange=async function(){var fs=this.files,front=f('gfront').checked,add=[];busy=true;msg('ছবি তৈরি হচ্ছে…');for(var i=0;i<fs.length;i++){try{var p=await prep(fs[i]);add.push({_url:p.url,_p:p,r:p.r,alt:'Mustakim Akunjee'})}catch(er){}}busy=false;msg('');cv.c.gallery=front?add.concat(cv.c.gallery):cv.c.gallery.concat(add);renderContent()};
+    app.querySelectorAll('[data-gl],[data-gr]').forEach(function(b){b.onclick=function(){var i=+(b.dataset.gl||b.dataset.gr),j=b.dataset.gl!=null?i-1:i+1,G=cv.c.gallery;if(j<0||j>=G.length)return;var t=G[i];G[i]=G[j];G[j]=t;renderContent()}});
+    app.querySelectorAll('[data-gx]').forEach(function(b){b.onclick=function(){if(confirm('ছবিটা গ্যালারি থেকে সরাবে?')){cv.c.gallery.splice(+b.dataset.gx,1);renderContent()}}});
+  }
+}
+async function prep(file){var bmp=await bitmap(file),full=await encode(bmp,1600,.82),th=await encode(bmp,720,.8);var fs=Math.min(1,1600/Math.max(bmp.width,bmp.height)),ts=Math.min(1,720/Math.max(bmp.width,bmp.height));return {full:full.blob,thumb:th.blob,ext:full.ext,url:URL.createObjectURL(th.blob),r:Math.round(bmp.width/bmp.height*100)/100,fw:Math.round(bmp.width*fs),tw:Math.round(bmp.width*ts)}}
+function readC(){
+  var c=cv.c,k=cv.k,g=function(id){var e=f(id);return e?e.value:null};
+  if(k==='texts'&&cv.sec)app.querySelectorAll('[data-ti]').forEach(function(e){var i=+e.dataset.ti,t=c.texts[i],o=JSON.parse(cv.orig).texts[i],v=tview(o),val=e.value;
+    if(e.dataset.l==='e'){if(val===v.en)t.en=o.en;else t.en=v.enRaw?val:rHTML(val||'',false)}
+    else{if(val===v.bn){if(o.bn!=null)t.bn=o.bn;else delete t.bn}else if(!val.trim())delete t.bn;else t.bn=attrEsc(v.bnRaw?val:rHTML(val,true))}
+    if(!String(t.en).trim()&&t.bn)t.en=unent(t.bn)});
+  if(k==='links')c.links.forEach(function(x,i){var v=g('lu'+i);if(v!=null)x.url=url(v)||x.url});
+  if(k==='typed')c.typed.bn.forEach(function(x,i){var b=g('yb'+i),e=g('ye'+i);if(b!=null){c.typed.bn[i]=b.trim();c.typed.en[i]=e.trim()}});
+  if(k==='seo')['bn','en'].forEach(function(l){var o=c.seo[l];o.title=g('so'+l+'t').trim();o.desc=g('so'+l+'d').trim();o.share=g('so'+l+'s').trim()});
+}
+async function saveContent(){
+  if(busy)return;readC();var c=cv.c,files=[],stamp=new Date().toISOString().slice(2,10).replace(/-/g,''),rnd=function(){return Math.random().toString(36).slice(2,7)};
+  if(cv.k==='typed'){var T=c.typed;for(var i=T.bn.length-1;i>=0;i--){if(!T.bn[i]&&!T.en[i]){T.bn.splice(i,1);T.en.splice(i,1)}else{T.bn[i]=T.bn[i]||T.en[i];T.en[i]=T.en[i]||T.bn[i]}}if(!T.bn.length){msg('অন্তত একটা পরিচয় রাখো।','err');return}}
+  if(cv.k==='seo'&&(!c.seo.en.title||!c.seo.bn.title)){msg('শিরোনাম খালি রাখা যাবে না।','err');return}
+  cv.files.forEach(function(p){var x=c.images[p.img],base=x.k.replace(/^img-/,'')+'-'+stamp+'-'+rnd(),e=p.ext;
+    files.push({path:'assets/img/'+base+'.'+e,blob:p.full},{path:'assets/img/'+base+'-s.'+e,blob:p.thumb});
+    x.src='/assets/img/'+base+'-s.'+e;if(x.srcset)x.srcset=x.src+' '+p.tw+'w, /assets/img/'+base+'.'+e+' '+p.fw+'w';if(x.full)x.full='/assets/img/'+base+'.'+e;x.h=Math.round(x.w/p.r)});
+  c.gallery=c.gallery.map(function(g){if(!g._p)return g;var base='gallery-'+stamp+'-'+rnd(),p=g._p,o={src:base,alt:g.alt,r:p.r};if(p.ext!=='webp')o.ext=p.ext;
+    files.push({path:'assets/img/'+base+'.'+p.ext,blob:p.full},{path:'assets/img/'+base+'-s.'+p.ext,blob:p.thumb});return o});
+  var names={texts:'লেখা',links:'লিংক',typed:'টাইপ হওয়া পরিচয়',seo:'Google ও শেয়ারের লেখা',images:'ছবি',gallery:'গ্যালারি'};
+  var ok=await save(c,files,'Admin: '+names[cv.k]+' বদল'+(cv.sec?' ('+cv.sec+')':''),'content');
+  if(ok){var m=okMsg,k=cv.k,sec=cv.sec;showContent(k);cv.sec=sec;renderContent();msg(m,'ok')}
+}
+document.getElementById('saveb').onclick=function(){mode==='site'?saveSite():mode==='content'?saveContent():onSave()};
+document.getElementById('back').onclick=function(){if(mode==='content'&&cv.sec){cv.sec=null;readC();renderContent();return}if(mode==='site'||mode==='content'){if(mode==='content'&&cdirty()&&!confirm('সেভ না করে ফিরে যাবে?'))return;msg('');showList();return}if(ed&&(ed.photos.some(function(p){return p._blob})||(f('pnbn')&&(f('pnbn').value||f('ptbn').value)))&&!confirm('সেভ না করে ফিরে যাবে?'))return;msg('');showList()};
 start();
 })();
 </script>

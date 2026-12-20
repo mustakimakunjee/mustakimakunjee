@@ -1,0 +1,1211 @@
+{
+ "texts": [
+  {
+   "k": "nav-1",
+   "sec": "nav",
+   "tag": "a",
+   "en": "About",
+   "bn": "পরিচয়"
+  },
+  {
+   "k": "nav-2",
+   "sec": "nav",
+   "tag": "a",
+   "en": "Roles",
+   "bn": "দায়িত্ব"
+  },
+  {
+   "k": "nav-3",
+   "sec": "nav",
+   "tag": "a",
+   "en": "Blood Hood"
+  },
+  {
+   "k": "nav-4",
+   "sec": "nav",
+   "tag": "a",
+   "en": "Journey",
+   "bn": "যাত্রা"
+  },
+  {
+   "k": "nav-5",
+   "sec": "nav",
+   "tag": "a",
+   "en": "Gallery",
+   "bn": "গ্যালারি"
+  },
+  {
+   "k": "nav-7",
+   "sec": "nav",
+   "tag": "a",
+   "en": "Contact",
+   "bn": "যোগাযোগ"
+  },
+  {
+   "k": "nav-8",
+   "sec": "nav",
+   "tag": "a",
+   "en": "About",
+   "bn": "পরিচয়"
+  },
+  {
+   "k": "nav-9",
+   "sec": "nav",
+   "tag": "a",
+   "en": "Roles",
+   "bn": "দায়িত্ব"
+  },
+  {
+   "k": "nav-10",
+   "sec": "nav",
+   "tag": "a",
+   "en": "Blood Hood"
+  },
+  {
+   "k": "nav-11",
+   "sec": "nav",
+   "tag": "a",
+   "en": "Journey",
+   "bn": "যাত্রা"
+  },
+  {
+   "k": "nav-12",
+   "sec": "nav",
+   "tag": "a",
+   "en": "Gallery",
+   "bn": "গ্যালারি"
+  },
+  {
+   "k": "nav-13",
+   "sec": "nav",
+   "tag": "a",
+   "en": "Contact",
+   "bn": "যোগাযোগ"
+  },
+  {
+   "k": "hero-1",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Based in Khulna, Bangladesh",
+   "bn": "খুলনা, বাংলাদেশ থেকে"
+  },
+  {
+   "k": "hero-2",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Mustakim"
+  },
+  {
+   "k": "hero-3",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Akunjee"
+  },
+  {
+   "k": "hero-4",
+   "sec": "hero",
+   "tag": "span",
+   "en": "I'm",
+   "bn": "আমি একজন"
+  },
+  {
+   "k": "hero-5",
+   "sec": "hero",
+   "tag": "p",
+   "en": "Founder &amp; CEO of <strong>Fanrmer Limited</strong>. I work for human rights, and I team up with young people who want to change things where they live.",
+   "bn": "<strong>Fanrmer Limited</strong>-এর প্রতিষ্ঠাতা ও সিইও। মানবাধিকার নিয়ে কাজ করি, আর তরুণদের সাথে মিলে নিজের এলাকায় পরিবর্তন আনার চেষ্টা করি।"
+  },
+  {
+   "k": "hero-6",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Let's talk",
+   "bn": "যোগাযোগ করুন"
+  },
+  {
+   "k": "hero-7",
+   "sec": "hero",
+   "tag": "span",
+   "en": "See my journey",
+   "bn": "আমার কাজ দেখুন"
+  },
+  {
+   "k": "hero-8",
+   "sec": "hero",
+   "tag": "small",
+   "en": "Facebook followers",
+   "bn": "ফেসবুক ফলোয়ার"
+  },
+  {
+   "k": "hero-9",
+   "sec": "hero",
+   "tag": "small",
+   "en": "Leadership roles",
+   "bn": "নেতৃত্বের দায়িত্ব"
+  },
+  {
+   "k": "hero-10",
+   "sec": "hero",
+   "tag": "small",
+   "en": "Ventures founded",
+   "bn": "প্রতিষ্ঠিত উদ্যোগ"
+  },
+  {
+   "k": "hero-11",
+   "sec": "hero",
+   "tag": "small",
+   "en": "Founder &amp; CEO, Fanrmer",
+   "bn": "প্রতিষ্ঠাতা ও সিইও, Fanrmer"
+  },
+  {
+   "k": "hero-12",
+   "sec": "hero",
+   "tag": "b",
+   "en": "Founder &amp; CEO",
+   "bn": "প্রতিষ্ঠাতা ও সিইও"
+  },
+  {
+   "k": "hero-13",
+   "sec": "hero",
+   "tag": "small",
+   "en": "Fanrmer Limited"
+  },
+  {
+   "k": "hero-14",
+   "sec": "hero",
+   "tag": "b",
+   "en": "Human Rights",
+   "bn": "মানবাধিকার কর্মী"
+  },
+  {
+   "k": "hero-15",
+   "sec": "hero",
+   "tag": "small",
+   "en": "General Secretary",
+   "bn": "সাধারণ সম্পাদক"
+  },
+  {
+   "k": "hero-16",
+   "sec": "hero",
+   "tag": "small",
+   "en": "Followers",
+   "bn": "ফলোয়ার"
+  },
+  {
+   "k": "hero-17",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Fanrmer Limited"
+  },
+  {
+   "k": "hero-18",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Khulna Setup",
+   "bn": "খুলনা সেটআপ"
+  },
+  {
+   "k": "hero-19",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Blood Hood"
+  },
+  {
+   "k": "hero-20",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Search Human Rights Society Bangladesh"
+  },
+  {
+   "k": "hero-21",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Volunteer for Bangladesh"
+  },
+  {
+   "k": "hero-22",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Swapnochura Jubo Songothon",
+   "bn": "স্বপ্নচূড়া যুব সংগঠন"
+  },
+  {
+   "k": "hero-23",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Khulna Polytechnic Institute",
+   "bn": "খুলনা পলিটেকনিক ইনস্টিটিউট"
+  },
+  {
+   "k": "hero-24",
+   "sec": "hero",
+   "tag": "span",
+   "en": "Esports Management",
+   "bn": "ই-স্পোর্টস ম্যানেজমেন্ট"
+  },
+  {
+   "k": "about-1",
+   "sec": "about",
+   "tag": "span",
+   "en": "About me",
+   "bn": "পরিচয়"
+  },
+  {
+   "k": "about-2",
+   "sec": "about",
+   "tag": "h2",
+   "en": "Tech meets <span class=\"gt\">people first</span>",
+   "bn": "প্রযুক্তি আর <span class='gt'>মানুষের পাশে</span>"
+  },
+  {
+   "k": "about-3",
+   "sec": "about",
+   "tag": "b",
+   "en": "Mustakim Akunjee"
+  },
+  {
+   "k": "about-4",
+   "sec": "about",
+   "tag": "small",
+   "en": "Khulna, Bangladesh",
+   "bn": "খুলনা, বাংলাদেশ"
+  },
+  {
+   "k": "about-5",
+   "sec": "about",
+   "tag": "h3",
+   "en": "Hi, I'm Mustakim Akunjee 👋",
+   "bn": "হাই, আমি মুস্তাকিম আকুঞ্জী 👋"
+  },
+  {
+   "k": "about-6",
+   "sec": "about",
+   "tag": "p",
+   "en": "I'm building <strong>Fanrmer Limited</strong>, a web and digital solutions company. Alongside it, I work for people who've been wronged with <strong>Search Human Rights Society Bangladesh</strong>, and I stay on the ground with volunteer and youth groups. I founded and coordinate <strong>Blood Hood</strong>, a free blood donation platform, and I'm the Chief Operating Officer of <strong>Khulna Setup</strong>, a Sundarbans tour operator.",
+   "bn": "আমি <strong>Fanrmer Limited</strong> গড়ে তুলছি, একটা ওয়েব ও ডিজিটাল সলিউশন প্রতিষ্ঠান। পাশাপাশি <strong>সার্চ মানবাধিকার সোসাইটি বাংলাদেশ</strong>-এ নিপীড়িত মানুষের পক্ষে কাজ করি, আর স্বেচ্ছাসেবী ও যুব সংগঠনের সাথে মাঠে থাকি। বিনামূল্যের রক্তদান প্ল্যাটফর্ম <strong>Blood Hood</strong>-এর প্রতিষ্ঠাতা ও কোঅর্ডিনেটর, আর সুন্দরবনের ট্যুর অপারেটর <strong>খুলনা সেটআপ</strong>-এর চিফ অপারেটিং অফিসার।"
+  },
+  {
+   "k": "about-7",
+   "sec": "about",
+   "tag": "p",
+   "en": "I believe real change comes when technology and standing by people go together.",
+   "bn": "বিশ্বাস করি, প্রযুক্তি আর মানুষের পাশে দাঁড়ানো একসাথে চললে সত্যিকারের বদল আসে।"
+  },
+  {
+   "k": "about-8",
+   "sec": "about",
+   "tag": "small",
+   "en": "Based in",
+   "bn": "ভিত্তি"
+  },
+  {
+   "k": "about-9",
+   "sec": "about",
+   "tag": "small",
+   "en": "Studies",
+   "bn": "পড়াশোনা"
+  },
+  {
+   "k": "about-10",
+   "sec": "about",
+   "tag": "small",
+   "en": "Facebook profile followers",
+   "bn": "ফেসবুক প্রোফাইল ফলোয়ার"
+  },
+  {
+   "k": "about-11",
+   "sec": "about",
+   "tag": "small",
+   "en": "Facebook page followers",
+   "bn": "ফেসবুক পেজ ফলোয়ার"
+  },
+  {
+   "k": "about-12",
+   "sec": "about",
+   "tag": "small",
+   "en": "Find me online",
+   "bn": "অনলাইনে খুঁজে পাবেন"
+  },
+  {
+   "k": "about-13",
+   "sec": "about",
+   "tag": "small",
+   "en": "My company",
+   "bn": "আমার প্রতিষ্ঠান"
+  },
+  {
+   "k": "about-14",
+   "sec": "about",
+   "tag": "b",
+   "en": "fanrmer.com.bd →"
+  },
+  {
+   "k": "roles-1",
+   "sec": "roles",
+   "tag": "span",
+   "en": "Roles",
+   "bn": "দায়িত্ব"
+  },
+  {
+   "k": "roles-2",
+   "sec": "roles",
+   "tag": "h2",
+   "en": "What I <span class=\"gt\">lead</span>",
+   "bn": "যেসব দায়িত্বে <span class='gt'>নেতৃত্ব দিচ্ছি</span>"
+  },
+  {
+   "k": "roles-3",
+   "sec": "roles",
+   "tag": "p",
+   "en": "Business, human rights and youth work. In all three, the aim is the same: to be useful to people.",
+   "bn": "ব্যবসা, মানবাধিকার আর যুব সংগঠন। তিন জায়গাতেই লক্ষ্য একটা: মানুষের কাজে আসা।"
+  },
+  {
+   "k": "roles-4",
+   "sec": "roles",
+   "tag": "h3",
+   "en": "Founder &amp; CEO",
+   "bn": "প্রতিষ্ঠাতা ও সিইও"
+  },
+  {
+   "k": "roles-5",
+   "sec": "roles",
+   "tag": "span",
+   "en": "Fanrmer Limited"
+  },
+  {
+   "k": "roles-6",
+   "sec": "roles",
+   "tag": "p",
+   "en": "A web and digital solutions company.",
+   "bn": "ওয়েব ও ডিজিটাল সলিউশনের প্রতিষ্ঠান।"
+  },
+  {
+   "k": "roles-7",
+   "sec": "roles",
+   "tag": "span",
+   "en": "Visit website",
+   "bn": "ওয়েবসাইট দেখুন"
+  },
+  {
+   "k": "roles-8",
+   "sec": "roles",
+   "tag": "h3",
+   "en": "Chief Operating Officer (COO)",
+   "bn": "চিফ অপারেটিং অফিসার (সিওও)"
+  },
+  {
+   "k": "roles-9",
+   "sec": "roles",
+   "tag": "span",
+   "en": "Khulna Setup",
+   "bn": "খুলনা সেটআপ"
+  },
+  {
+   "k": "roles-10",
+   "sec": "roles",
+   "tag": "p",
+   "en": "A Sundarbans tour operator from Khulna.",
+   "bn": "খুলনা থেকে সুন্দরবন ভ্রমণের ট্যুর অপারেটর।"
+  },
+  {
+   "k": "roles-11",
+   "sec": "roles",
+   "tag": "h3",
+   "en": "Founder &amp; Coordinator",
+   "bn": "প্রতিষ্ঠাতা ও কোঅর্ডিনেটর"
+  },
+  {
+   "k": "roles-12",
+   "sec": "roles",
+   "tag": "span",
+   "en": "Blood Hood"
+  },
+  {
+   "k": "roles-13",
+   "sec": "roles",
+   "tag": "p",
+   "en": "A completely free blood donation platform from Khulna: find donors, request blood.",
+   "bn": "খুলনা থেকে সম্পূর্ণ বিনামূল্যের রক্তদান প্ল্যাটফর্ম: ডোনার খুঁজুন, রক্তের অনুরোধ দিন।"
+  },
+  {
+   "k": "roles-14",
+   "sec": "roles",
+   "tag": "span",
+   "en": "See the project",
+   "bn": "প্রজেক্ট দেখুন"
+  },
+  {
+   "k": "roles-15",
+   "sec": "roles",
+   "tag": "h3",
+   "en": "General Secretary, Khulna Regional Committee",
+   "bn": "সাধারণ সম্পাদক, খুলনা আঞ্চলিক কমিটি"
+  },
+  {
+   "k": "roles-16",
+   "sec": "roles",
+   "tag": "span",
+   "en": "Search Human Rights Society Bangladesh",
+   "bn": "সার্চ মানবাধিকার সোসাইটি বাংলাদেশ"
+  },
+  {
+   "k": "roles-17",
+   "sec": "roles",
+   "tag": "p",
+   "en": "Standing with people who've been wronged, and spreading awareness of rights.",
+   "bn": "নিপীড়িত মানুষের পাশে দাঁড়ানো ও অধিকার নিয়ে সচেতনতা।"
+  },
+  {
+   "k": "roles-18",
+   "sec": "roles",
+   "tag": "h3",
+   "en": "General Secretary, Batiaghata Upazila Board",
+   "bn": "সাধারণ সম্পাদক, বটিয়াঘাটা উপজেলা বোর্ড"
+  },
+  {
+   "k": "roles-19",
+   "sec": "roles",
+   "tag": "span",
+   "en": "Volunteer for Bangladesh"
+  },
+  {
+   "k": "roles-20",
+   "sec": "roles",
+   "tag": "p",
+   "en": "Local work with young volunteers.",
+   "bn": "তরুণ স্বেচ্ছাসেবকদের নিয়ে এলাকার কাজ।"
+  },
+  {
+   "k": "roles-21",
+   "sec": "roles",
+   "tag": "span",
+   "en": "Facebook page",
+   "bn": "ফেসবুক পেজ"
+  },
+  {
+   "k": "roles-22",
+   "sec": "roles",
+   "tag": "h3",
+   "en": "ICT Affairs Secretary",
+   "bn": "আইসিটি বিষয়ক সম্পাদক"
+  },
+  {
+   "k": "roles-23",
+   "sec": "roles",
+   "tag": "span",
+   "en": "Swapnochura Jubo Songothon",
+   "bn": "স্বপ্নচূড়া যুব সংগঠন"
+  },
+  {
+   "k": "roles-24",
+   "sec": "roles",
+   "tag": "p",
+   "en": "Technology work for the youth organization in Baliyadanga, Batiaghata.",
+   "bn": "বালিয়াডাঙ্গা, বটিয়াঘাটার যুব সংগঠনের প্রযুক্তি বিষয়ক কাজ।"
+  },
+  {
+   "k": "roles-25",
+   "sec": "roles",
+   "tag": "h3",
+   "en": "Student",
+   "bn": "শিক্ষার্থী"
+  },
+  {
+   "k": "roles-26",
+   "sec": "roles",
+   "tag": "span",
+   "en": "Khulna Polytechnic Institute",
+   "bn": "খুলনা পলিটেকনিক ইনস্টিটিউট"
+  },
+  {
+   "k": "roles-27",
+   "sec": "roles",
+   "tag": "p",
+   "en": "Running a company and organizations alongside studies.",
+   "bn": "পড়াশোনার পাশাপাশি উদ্যোগ আর সংগঠনের কাজ।"
+  },
+  {
+   "k": "services-1",
+   "sec": "services",
+   "tag": "span",
+   "en": "What I do",
+   "bn": "যা করি"
+  },
+  {
+   "k": "services-2",
+   "sec": "services",
+   "tag": "h2",
+   "en": "How I can <span class=\"gt\">help</span>",
+   "bn": "কীভাবে <span class='gt'>সাহায্য করতে পারি</span>"
+  },
+  {
+   "k": "services-3",
+   "sec": "services",
+   "tag": "p",
+   "en": "Whether it's a business, an organization or an event, here's what we can work on together.",
+   "bn": "প্রতিষ্ঠান, সংগঠন বা ইভেন্ট, যেকোনো কাজে একসাথে কাজ করতে পারি।"
+  },
+  {
+   "k": "services-4",
+   "sec": "services",
+   "tag": "h3",
+   "en": "Websites &amp; digital solutions",
+   "bn": "ওয়েবসাইট ও ডিজিটাল সলিউশন"
+  },
+  {
+   "k": "services-5",
+   "sec": "services",
+   "tag": "p",
+   "en": "Websites and digital platforms for businesses and organizations, through Fanrmer Limited.",
+   "bn": "Fanrmer Limited-এর মাধ্যমে ব্যবসা আর সংগঠনের জন্য ওয়েবসাইট ও ডিজিটাল প্ল্যাটফর্ম।"
+  },
+  {
+   "k": "services-6",
+   "sec": "services",
+   "tag": "li",
+   "en": "Business websites",
+   "bn": "ব্যবসার ওয়েবসাইট"
+  },
+  {
+   "k": "services-7",
+   "sec": "services",
+   "tag": "li",
+   "en": "Web platforms",
+   "bn": "ওয়েব প্ল্যাটফর্ম"
+  },
+  {
+   "k": "services-8",
+   "sec": "services",
+   "tag": "li",
+   "en": "Digital presence",
+   "bn": "ডিজিটাল উপস্থিতি"
+  },
+  {
+   "k": "services-9",
+   "sec": "services",
+   "tag": "h3",
+   "en": "Event &amp; esports management",
+   "bn": "ইভেন্ট ও ই-স্পোর্টস ম্যানেজমেন্ট"
+  },
+  {
+   "k": "services-10",
+   "sec": "services",
+   "tag": "p",
+   "en": "From planning a tournament or event to running it on the day.",
+   "bn": "টুর্নামেন্ট আর ইভেন্টের পরিকল্পনা থেকে আয়োজনের দিন পর্যন্ত।"
+  },
+  {
+   "k": "services-11",
+   "sec": "services",
+   "tag": "li",
+   "en": "Planning",
+   "bn": "পরিকল্পনা"
+  },
+  {
+   "k": "services-12",
+   "sec": "services",
+   "tag": "li",
+   "en": "Team coordination",
+   "bn": "দল সমন্বয়"
+  },
+  {
+   "k": "services-13",
+   "sec": "services",
+   "tag": "li",
+   "en": "On-the-day management",
+   "bn": "ইভেন্টের দিনের ব্যবস্থাপনা"
+  },
+  {
+   "k": "services-14",
+   "sec": "services",
+   "tag": "h3",
+   "en": "Youth &amp; volunteer leadership",
+   "bn": "যুব ও স্বেচ্ছাসেবী নেতৃত্ব"
+  },
+  {
+   "k": "services-15",
+   "sec": "services",
+   "tag": "p",
+   "en": "Organizing young people, campaigns and community service.",
+   "bn": "তরুণদের সংগঠিত করা, ক্যাম্পেইন আর সমাজসেবামূলক কাজ।"
+  },
+  {
+   "k": "services-16",
+   "sec": "services",
+   "tag": "li",
+   "en": "Campaigns",
+   "bn": "ক্যাম্পেইন"
+  },
+  {
+   "k": "services-17",
+   "sec": "services",
+   "tag": "li",
+   "en": "Volunteer teams",
+   "bn": "স্বেচ্ছাসেবী দল"
+  },
+  {
+   "k": "services-18",
+   "sec": "services",
+   "tag": "li",
+   "en": "Blood donation drives",
+   "bn": "রক্তদান কার্যক্রম"
+  },
+  {
+   "k": "services-19",
+   "sec": "services",
+   "tag": "h3",
+   "en": "Human rights &amp; social work",
+   "bn": "মানবাধিকার ও সামাজিক কাজ"
+  },
+  {
+   "k": "services-20",
+   "sec": "services",
+   "tag": "p",
+   "en": "Standing with people who've been wronged, and raising awareness of rights.",
+   "bn": "নিপীড়িত মানুষের পাশে দাঁড়ানো আর অধিকার নিয়ে সচেতনতা।"
+  },
+  {
+   "k": "services-21",
+   "sec": "services",
+   "tag": "li",
+   "en": "Awareness",
+   "bn": "সচেতনতা"
+  },
+  {
+   "k": "services-22",
+   "sec": "services",
+   "tag": "li",
+   "en": "Connecting people to support",
+   "bn": "সহায়তা পৌঁছে দেওয়া"
+  },
+  {
+   "k": "services-23",
+   "sec": "services",
+   "tag": "li",
+   "en": "Civic education",
+   "bn": "নাগরিক শিক্ষা"
+  },
+  {
+   "k": "bloodhood-1",
+   "sec": "bloodhood",
+   "tag": "span",
+   "en": "My project",
+   "bn": "আমার প্রজেক্ট"
+  },
+  {
+   "k": "bloodhood-2",
+   "sec": "bloodhood",
+   "tag": "h2",
+   "en": "Give blood, <span class=\"gt\">save lives</span>",
+   "bn": "রক্ত দিই, <span class='gt'>জীবন বাঁচাই</span>"
+  },
+  {
+   "k": "bloodhood-3",
+   "sec": "bloodhood",
+   "tag": "small",
+   "en": "Facebook followers",
+   "bn": "ফেসবুক ফলোয়ার"
+  },
+  {
+   "k": "bloodhood-4",
+   "sec": "bloodhood",
+   "tag": "small",
+   "en": "Free",
+   "bn": "বিনামূল্যে"
+  },
+  {
+   "k": "bloodhood-5",
+   "sec": "bloodhood",
+   "tag": "small",
+   "en": "Always open",
+   "bn": "সবসময় খোলা"
+  },
+  {
+   "k": "bloodhood-6",
+   "sec": "bloodhood",
+   "tag": "b",
+   "en": "Blood Hood"
+  },
+  {
+   "k": "bloodhood-7",
+   "sec": "bloodhood",
+   "tag": "small",
+   "en": "রক্তের সন্ধান"
+  },
+  {
+   "k": "bloodhood-8",
+   "sec": "bloodhood",
+   "tag": "span",
+   "en": "Founder &amp; Coordinator · Mustakim Akunjee",
+   "bn": "প্রতিষ্ঠাতা ও কোঅর্ডিনেটর · Mustakim Akunjee"
+  },
+  {
+   "k": "bloodhood-9",
+   "sec": "bloodhood",
+   "tag": "p",
+   "en": "A completely free blood donation platform that started in Khulna. The aim: when someone needs blood, find a donor fast and get the request out.",
+   "bn": "খুলনা থেকে শুরু হওয়া একটা সম্পূর্ণ বিনামূল্যের রক্তদান প্ল্যাটফর্ম। দরকারের সময় দ্রুত ডোনার খুঁজে পাওয়া আর রক্তের অনুরোধ পৌঁছে দেওয়াই লক্ষ্য।"
+  },
+  {
+   "k": "bloodhood-10",
+   "sec": "bloodhood",
+   "tag": "span",
+   "en": "Request blood",
+   "bn": "রক্তের অনুরোধ"
+  },
+  {
+   "k": "bloodhood-11",
+   "sec": "bloodhood",
+   "tag": "span",
+   "en": "Find donors",
+   "bn": "ডোনার খুঁজুন"
+  },
+  {
+   "k": "bloodhood-12",
+   "sec": "bloodhood",
+   "tag": "span",
+   "en": "Donation camps",
+   "bn": "রক্তদান ক্যাম্প"
+  },
+  {
+   "k": "bloodhood-13",
+   "sec": "bloodhood",
+   "tag": "span",
+   "en": "Organizations",
+   "bn": "সংগঠন"
+  },
+  {
+   "k": "bloodhood-14",
+   "sec": "bloodhood",
+   "tag": "h4",
+   "en": "For organizations, free",
+   "bn": "সংগঠনের জন্য, বিনামূল্যে"
+  },
+  {
+   "k": "bloodhood-15",
+   "sec": "bloodhood",
+   "tag": "p",
+   "en": "Colleges, universities, NGOs and hospitals can join to track their members' donations, run camps, appear on the leaderboard and notify members directly. Blood Hood communities are running in Khulna and Chattogram.",
+   "bn": "কলেজ, বিশ্ববিদ্যালয়, NGO বা হাসপাতাল, যেকোনো রক্তদান সংগঠন যুক্ত হয়ে সদস্যদের রক্তদান ট্র্যাক করতে, ক্যাম্প চালাতে, লিডারবোর্ডে নাম রাখতে আর সদস্যদের নোটিফিকেশন পাঠাতে পারে। খুলনা ও চট্টগ্রামে Blood Hood কমিউনিটি চলছে।"
+  },
+  {
+   "k": "bloodhood-16",
+   "sec": "bloodhood",
+   "tag": "span",
+   "en": "bloodhood.pro.bd"
+  },
+  {
+   "k": "bloodhood-17",
+   "sec": "bloodhood",
+   "tag": "span",
+   "en": "Facebook page",
+   "bn": "ফেসবুক পেজ"
+  },
+  {
+   "k": "journey-1",
+   "sec": "journey",
+   "tag": "span",
+   "en": "Journey",
+   "bn": "যাত্রা"
+  },
+  {
+   "k": "journey-2",
+   "sec": "journey",
+   "tag": "h2",
+   "en": "Where I've <span class=\"gt\">shown up</span>",
+   "bn": "যেখানে যেখানে <span class='gt'>ছিলাম</span>"
+  },
+  {
+   "k": "journey-3",
+   "sec": "journey",
+   "tag": "button",
+   "en": "All",
+   "bn": "সব"
+  },
+  {
+   "k": "journey-4",
+   "sec": "journey",
+   "tag": "button",
+   "en": "Human rights",
+   "bn": "মানবাধিকার"
+  },
+  {
+   "k": "journey-5",
+   "sec": "journey",
+   "tag": "button",
+   "en": "Youth &amp; civic",
+   "bn": "যুব ও নাগরিক"
+  },
+  {
+   "k": "journey-6",
+   "sec": "journey",
+   "tag": "button",
+   "en": "Esports",
+   "bn": "ই-স্পোর্টস"
+  },
+  {
+   "k": "journey-7",
+   "sec": "journey",
+   "tag": "button",
+   "en": "Community",
+   "bn": "সমাজ ও প্রকৃতি"
+  },
+  {
+   "k": "gallery-1",
+   "sec": "gallery",
+   "tag": "span",
+   "en": "Gallery",
+   "bn": "গ্যালারি"
+  },
+  {
+   "k": "gallery-2",
+   "sec": "gallery",
+   "tag": "h2",
+   "en": "A few <span class=\"gt\">moments</span>",
+   "bn": "কিছু <span class='gt'>মুহূর্ত</span>"
+  },
+  {
+   "k": "faq-1",
+   "sec": "faq",
+   "tag": "span",
+   "en": "FAQ",
+   "bn": "প্রশ্ন ও উত্তর"
+  },
+  {
+   "k": "faq-2",
+   "sec": "faq",
+   "tag": "h2",
+   "en": "Common <span class=\"gt\">questions</span>",
+   "bn": "সাধারণ <span class='gt'>প্রশ্ন</span>"
+  },
+  {
+   "k": "faq-3",
+   "sec": "faq",
+   "tag": "summary",
+   "en": "Who is Mustakim Akunjee?",
+   "bn": "মুস্তাকিম আকুঞ্জী কে?"
+  },
+  {
+   "k": "faq-4",
+   "sec": "faq",
+   "tag": "div",
+   "en": "Mustakim Akunjee is an entrepreneur, human rights activist and web developer from Khulna, Bangladesh. He is the Founder &amp; CEO of Fanrmer Limited, Founder &amp; Coordinator of Blood Hood, Chief Operating Officer of Khulna Setup, and General Secretary of the Khulna Regional Committee of Search Human Rights Society Bangladesh.",
+   "bn": "মুস্তাকিম আকুঞ্জী (Mustakim Akunjee) খুলনা, বাংলাদেশের একজন উদ্যোক্তা, মানবাধিকার কর্মী ও ওয়েব ডেভেলপার। তিনি Fanrmer Limited-এর প্রতিষ্ঠাতা ও সিইও, Blood Hood-এর প্রতিষ্ঠাতা ও কোঅর্ডিনেটর, খুলনা সেটআপের চিফ অপারেটিং অফিসার, এবং সার্চ মানবাধিকার সোসাইটি বাংলাদেশের খুলনা আঞ্চলিক কমিটির সাধারণ সম্পাদক।"
+  },
+  {
+   "k": "faq-5",
+   "sec": "faq",
+   "tag": "summary",
+   "en": "What is Fanrmer Limited?",
+   "bn": "Fanrmer Limited কী?"
+  },
+  {
+   "k": "faq-6",
+   "sec": "faq",
+   "tag": "div",
+   "en": "Fanrmer Limited is a web and digital solutions company, founded and led by Mustakim Akunjee as CEO. Website: <a href=\"https://www.fanrmer.com.bd/\" target=\"_blank\" rel=\"noopener\">fanrmer.com.bd</a>",
+   "bn": "Fanrmer Limited একটি ওয়েব ও ডিজিটাল সলিউশন প্রতিষ্ঠান, যার প্রতিষ্ঠাতা ও সিইও মুস্তাকিম আকুঞ্জী। ওয়েবসাইট: <a href='https://www.fanrmer.com.bd/' target='_blank' rel='noopener'>fanrmer.com.bd</a>"
+  },
+  {
+   "k": "faq-7",
+   "sec": "faq",
+   "tag": "summary",
+   "en": "What is Blood Hood?",
+   "bn": "Blood Hood কী?"
+  },
+  {
+   "k": "faq-8",
+   "sec": "faq",
+   "tag": "div",
+   "en": "Blood Hood is a completely free blood donation platform that started in Khulna, where people can find donors and request blood. Mustakim Akunjee is its founder and coordinator. Website: <a href=\"https://bloodhood.pro.bd/\" target=\"_blank\" rel=\"noopener\">bloodhood.pro.bd</a>",
+   "bn": "Blood Hood খুলনা থেকে শুরু হওয়া একটি সম্পূর্ণ বিনামূল্যের রক্তদান প্ল্যাটফর্ম, যেখানে ডোনার খোঁজা ও রক্তের অনুরোধ দেওয়া যায়। এর প্রতিষ্ঠাতা ও কোঅর্ডিনেটর মুস্তাকিম আকুঞ্জী। ওয়েবসাইট: <a href='https://bloodhood.pro.bd/' target='_blank' rel='noopener'>bloodhood.pro.bd</a>"
+  },
+  {
+   "k": "faq-9",
+   "sec": "faq",
+   "tag": "summary",
+   "en": "Where does Mustakim Akunjee study?",
+   "bn": "মুস্তাকিম আকুঞ্জী কোথায় পড়াশোনা করেন?"
+  },
+  {
+   "k": "faq-10",
+   "sec": "faq",
+   "tag": "div",
+   "en": "Mustakim Akunjee is a student at Khulna Polytechnic Institute.",
+   "bn": "মুস্তাকিম আকুঞ্জী খুলনা পলিটেকনিক ইনস্টিটিউটের শিক্ষার্থী।"
+  },
+  {
+   "k": "faq-11",
+   "sec": "faq",
+   "tag": "summary",
+   "en": "How can I contact Mustakim Akunjee?",
+   "bn": "মুস্তাকিম আকুঞ্জীর সাথে কীভাবে যোগাযোগ করব?"
+  },
+  {
+   "k": "contact-1",
+   "sec": "contact",
+   "tag": "span",
+   "en": "Contact",
+   "bn": "যোগাযোগ"
+  },
+  {
+   "k": "contact-2",
+   "sec": "contact",
+   "tag": "h2",
+   "en": "Let's build <span class=\"gt\">something</span> together",
+   "bn": "চলুন একসাথে <span class='gt'>কিছু করি</span>"
+  },
+  {
+   "k": "contact-3",
+   "sec": "contact",
+   "tag": "p",
+   "en": "A new project, a collaboration, or just to say hello. Write to me directly.",
+   "bn": "নতুন প্রজেক্ট, সহযোগিতা, বা শুধু হ্যালো বলতে, সরাসরি লিখুন।"
+  },
+  {
+   "k": "contact-4",
+   "sec": "contact",
+   "tag": "small",
+   "en": "WhatsApp"
+  },
+  {
+   "k": "contact-5",
+   "sec": "contact",
+   "tag": "small",
+   "en": "Call",
+   "bn": "কল"
+  },
+  {
+   "k": "contact-6",
+   "sec": "contact",
+   "tag": "small",
+   "en": "Email",
+   "bn": "ইমেইল"
+  },
+  {
+   "k": "contact-7",
+   "sec": "contact",
+   "tag": "h3",
+   "en": "Send a message ✉️",
+   "bn": "একটা বার্তা পাঠান ✉️"
+  },
+  {
+   "k": "contact-8",
+   "sec": "contact",
+   "tag": "span",
+   "en": "Your name",
+   "bn": "আপনার নাম"
+  },
+  {
+   "k": "contact-9",
+   "sec": "contact",
+   "tag": "span",
+   "en": "Message",
+   "bn": "বার্তা"
+  },
+  {
+   "k": "contact-10",
+   "sec": "contact",
+   "tag": "span",
+   "en": "WhatsApp"
+  },
+  {
+   "k": "contact-11",
+   "sec": "contact",
+   "tag": "span",
+   "en": "Email",
+   "bn": "ইমেইল"
+  },
+  {
+   "k": "footer-1",
+   "sec": "footer",
+   "tag": "span",
+   "en": "Mustakim Akunjee"
+  },
+  {
+   "k": "footer-2",
+   "sec": "footer",
+   "tag": "p",
+   "en": "Entrepreneur · Youth Organizer · Human Rights Activist",
+   "bn": "উদ্যোক্তা · যুব সংগঠক · মানবাধিকার কর্মী"
+  },
+  {
+   "k": "footer-3",
+   "sec": "footer",
+   "tag": "span",
+   "en": "© 2026 Mustakim Akunjee",
+   "bn": "© ২০২৬ মুস্তাকিম আকুঞ্জী"
+  }
+ ],
+ "links": [
+  {
+   "k": "link-1",
+   "label": "My company fanrmer.com.bd →",
+   "url": "https://www.fanrmer.com.bd/"
+  },
+  {
+   "k": "link-2",
+   "label": "01 Founder & CEO Fanrmer Limited A web and digital solutions",
+   "url": "https://www.fanrmer.com.bd/"
+  },
+  {
+   "k": "link-3",
+   "label": "02 Chief Operating Officer (COO) Khulna Setup A Sundarbans t",
+   "url": "https://khulnasetup.com.bd/"
+  },
+  {
+   "k": "link-4",
+   "label": "05 General Secretary, Batiaghata Upazila Board Volunteer for",
+   "url": "https://www.facebook.com/VolunteerforBangladesh"
+  },
+  {
+   "k": "link-5",
+   "label": "bloodhood.pro.bd",
+   "url": "https://bloodhood.pro.bd/"
+  },
+  {
+   "k": "link-6",
+   "label": "Facebook page",
+   "url": "https://www.facebook.com/bloodhoodBangladesh"
+  },
+  {
+   "k": "link-7",
+   "label": "fanrmer.com.bd",
+   "url": "https://www.fanrmer.com.bd/"
+  },
+  {
+   "k": "link-8",
+   "label": "bloodhood.pro.bd",
+   "url": "https://bloodhood.pro.bd/"
+  }
+ ],
+ "images": [
+  {
+   "k": "img-hero",
+   "label": "উপরের বড় ছবি",
+   "src": "/assets/img/hero-s.webp",
+   "srcset": "/assets/img/hero-s.webp 600w, /assets/img/hero.webp 1200w",
+   "full": null,
+   "w": 600,
+   "h": 720,
+   "alt": "Mustakim Akunjee, entrepreneur and human rights activist from Khulna"
+  },
+  {
+   "k": "img-denim",
+   "label": "আমার সম্পর্কে অংশের ছবি",
+   "src": "/assets/img/denim-s.webp",
+   "srcset": "/assets/img/denim-s.webp 540w, /assets/img/denim.webp 1200w",
+   "full": null,
+   "w": 540,
+   "h": 717,
+   "alt": "Mustakim Akunjee on a tree-lined road in Khulna"
+  },
+  {
+   "k": "img-bloodhood-1",
+   "label": "Blood Hood ছবি ১",
+   "src": "/assets/img/bloodhood-1-s.webp",
+   "srcset": null,
+   "full": "/assets/img/bloodhood-1.webp",
+   "w": 560,
+   "h": 700,
+   "alt": "Blood Hood, the free blood donation platform founded by Mustakim Akunjee"
+  },
+  {
+   "k": "img-bloodhood-2",
+   "label": "Blood Hood ছবি ২",
+   "src": "/assets/img/bloodhood-2-s.webp",
+   "srcset": null,
+   "full": "/assets/img/bloodhood-2.webp",
+   "w": 560,
+   "h": 700,
+   "alt": "The new Blood Hood app design, showing donor statistics for Khulna"
+  },
+  {
+   "k": "img-bloodhood-join",
+   "label": "Blood Hood পোস্টার",
+   "src": "/assets/img/bloodhood-join-s.webp",
+   "srcset": null,
+   "full": "/assets/img/bloodhood-join.webp",
+   "w": 560,
+   "h": 559,
+   "alt": "Blood Hood poster inviting colleges, universities, NGOs and hospitals to join for free"
+  }
+ ],
+ "gallery": [
+  {
+   "src": "p1",
+   "alt": "Mustakim Akunjee on a riverbank in a blue shirt",
+   "r": 0.67
+  },
+  {
+   "src": "p6",
+   "alt": "Black and white portrait of Mustakim Akunjee",
+   "r": 0.75
+  },
+  {
+   "src": "p2",
+   "alt": "Mustakim Akunjee in a blue panjabi by the water",
+   "r": 0.67
+  },
+  {
+   "src": "p5",
+   "alt": "Mustakim Akunjee on a flag-lined path",
+   "r": 0.75
+  },
+  {
+   "src": "p9",
+   "alt": "Mustakim Akunjee in a blue panjabi on a rope swing",
+   "r": 0.67
+  },
+  {
+   "src": "p7",
+   "alt": "Mustakim Akunjee with a trophy",
+   "r": 0.75
+  },
+  {
+   "src": "p3",
+   "alt": "Mustakim Akunjee leaning on a tree",
+   "r": 0.75
+  },
+  {
+   "src": "p10",
+   "alt": "Mustakim Akunjee, mirror selfie by the window in Khulna",
+   "r": 1.0
+  }
+ ],
+ "typed": {
+  "en": [
+   "an Entrepreneur",
+   "a Human Rights Activist",
+   "a Youth Organizer",
+   "the CEO of Fanrmer",
+   "the COO of Khulna Setup",
+   "the Founder of Blood Hood",
+   "an Esports Organizer",
+   "a Web Developer"
+  ],
+  "bn": [
+   "উদ্যোক্তা",
+   "মানবাধিকার কর্মী",
+   "যুব সংগঠক",
+   "Fanrmer-এর সিইও",
+   "খুলনা সেটআপের সিওও",
+   "Blood Hood-এর প্রতিষ্ঠাতা",
+   "ই-স্পোর্টস সংগঠক",
+   "ওয়েব ডেভেলপার"
+  ]
+ },
+ "seo": {
+  "en": {
+   "title": "Mustakim Akunjee | Entrepreneur, Youth Organizer, Human Rights Activist & Web Developer",
+   "desc": "Mustakim Akunjee is an entrepreneur, youth organizer, human rights activist and web developer from Khulna, Bangladesh: Founder & CEO of Fanrmer Limited, Founder & Coordinator of Blood Hood, COO of Khulna Setup.",
+   "share": "Founder & CEO of Fanrmer Limited. Human rights activist and youth organizer from Khulna, Bangladesh."
+  },
+  "bn": {
+   "title": "মুস্তাকিম আকুঞ্জী (Mustakim Akunjee) | উদ্যোক্তা, যুব সংগঠক, মানবাধিকার কর্মী ও ওয়েব ডেভেলপার, খুলনা",
+   "desc": "মুস্তাকিম আকুঞ্জী (Mustakim Akunjee) খুলনার একজন উদ্যোক্তা, যুব সংগঠক, মানবাধিকার কর্মী ও ওয়েব ডেভেলপার। Fanrmer Limited-এর প্রতিষ্ঠাতা ও সিইও, Blood Hood-এর প্রতিষ্ঠাতা ও কোঅর্ডিনেটর, খুলনা সেটআপের সিওও এবং সার্চ মানবাধিকার সোসাইটি বাংলাদেশের খুলনা আঞ্চলিক কমিটির সাধারণ সম্পাদক।",
+   "share": "Fanrmer Limited-এর প্রতিষ্ঠাতা ও সিইও, Blood Hood-এর প্রতিষ্ঠাতা, মানবাধিকার কর্মী ও যুব সংগঠক, খুলনা।"
+  }
+ }
+}
