@@ -161,6 +161,65 @@
    ]
   },
   {
+   "anchor": "jagoron",
+   "cat": "youth",
+   "when": {
+    "en": "December 2026 · Khulna",
+    "bn": "ডিসেম্বর ২০২৬ · খুলনা"
+   },
+   "title": {
+    "en": "JAGORON Project training",
+    "bn": "JAGORON Project-এর প্রশিক্ষণ"
+   },
+   "paras": [
+    {
+     "en": "Swapnachura Youth Organization was one of 6 organizations selected from 18 in Khulna district through SOS Children's Villages and CARE. Four of us joined the two-day <strong>“Leadership, Innovation and Capacity Development for YLOs”</strong> training under the JAGORON Project at Hotel Royal International, Khulna.",
+     "bn": "খুলনা জেলার ১৮টি সংগঠনের মধ্য থেকে SOS Children's Villages ও CARE-এর বাছাইয়ে নির্বাচিত ৬টি সংগঠনের একটি স্বপ্নচূড়া যুব সংগঠন। JAGORON Project-এর আওতায় Hotel Royal International, Khulna-তে অনুষ্ঠিত দুই দিনব্যাপী <strong>“Leadership, Innovation and Capacity Development for YLOs”</strong> প্রশিক্ষণে আমরা ৪ জন সদস্য অংশ নিয়েছি।"
+    },
+    {
+     "en": "Leadership, innovation, SWOT analysis, resource mobilization and MEAL — and a proud moment: <strong>first place in the training quiz</strong>, with a prize to bring home.",
+     "bn": "নেতৃত্ব, উদ্ভাবন, SWOT Analysis, Resource Mobilization ও MEAL শেখার পাশাপাশি গর্বের মুহূর্ত: প্রশিক্ষণের quiz-এ <strong>প্রথম স্থান</strong> অর্জন করে পুরস্কার পেয়েছি।"
+    }
+   ],
+   "photos": [
+    {
+     "src": "jagoron-prize",
+     "w": 4,
+     "hide": false,
+     "alt": "Mustakim Akunjee receiving the first-place quiz prize at the JAGORON Project training in Khulna",
+     "r": 1.33
+    },
+    {
+     "src": "jagoron-notes",
+     "w": 2,
+     "hide": false,
+     "alt": "Mustakim Akunjee taking notes at the JAGORON Project training in Khulna",
+     "r": 0.75
+    },
+    {
+     "src": "jagoron-presentation",
+     "w": 3,
+     "hide": false,
+     "alt": "Swapnachura Youth Organization presenting their group work at the JAGORON Project training",
+     "r": 1.33
+    },
+    {
+     "src": "jagoron-groupwork",
+     "w": 3,
+     "hide": false,
+     "alt": "Mustakim Akunjee and his team preparing their action plan at the JAGORON Project training",
+     "r": 1.33
+    },
+    {
+     "src": "jagoron-session",
+     "w": 6,
+     "hide": false,
+     "alt": "Mustakim Akunjee listening during a session of the JAGORON Project training",
+     "r": 1.33
+    }
+   ]
+  },
+  {
    "cat": "youth",
    "when": {
     "en": "January 2026 · Khulna",
@@ -244,65 +303,6 @@
      "hide": false,
      "alt": "Mustakim Akunjee with the Khulna Division esports community",
      "r": 1.78
-    }
-   ]
-  },
-  {
-   "anchor": "jagoron",
-   "cat": "youth",
-   "when": {
-    "en": "December 2026 · Khulna",
-    "bn": "ডিসেম্বর ২০২৬ · খুলনা"
-   },
-   "title": {
-    "en": "JAGORON Project training",
-    "bn": "JAGORON Project-এর প্রশিক্ষণ"
-   },
-   "paras": [
-    {
-     "en": "Swapnachura Youth Organization was one of 6 organizations selected from 18 in Khulna district through SOS Children's Villages and CARE. Four of us joined the two-day <strong>“Leadership, Innovation and Capacity Development for YLOs”</strong> training under the JAGORON Project at Hotel Royal International, Khulna.",
-     "bn": "খুলনা জেলার ১৮টি সংগঠনের মধ্য থেকে SOS Children's Villages ও CARE-এর বাছাইয়ে নির্বাচিত ৬টি সংগঠনের একটি স্বপ্নচূড়া যুব সংগঠন। JAGORON Project-এর আওতায় Hotel Royal International, Khulna-তে অনুষ্ঠিত দুই দিনব্যাপী <strong>“Leadership, Innovation and Capacity Development for YLOs”</strong> প্রশিক্ষণে আমরা ৪ জন সদস্য অংশ নিয়েছি।"
-    },
-    {
-     "en": "Leadership, innovation, SWOT analysis, resource mobilization and MEAL — and a proud moment: <strong>first place in the training quiz</strong>, with a prize to bring home.",
-     "bn": "নেতৃত্ব, উদ্ভাবন, SWOT Analysis, Resource Mobilization ও MEAL শেখার পাশাপাশি গর্বের মুহূর্ত: প্রশিক্ষণের quiz-এ <strong>প্রথম স্থান</strong> অর্জন করে পুরস্কার পেয়েছি।"
-    }
-   ],
-   "photos": [
-    {
-     "src": "jagoron-prize",
-     "w": 4,
-     "hide": false,
-     "alt": "Mustakim Akunjee receiving the first-place quiz prize at the JAGORON Project training in Khulna",
-     "r": 1.33
-    },
-    {
-     "src": "jagoron-notes",
-     "w": 2,
-     "hide": false,
-     "alt": "Mustakim Akunjee taking notes at the JAGORON Project training in Khulna",
-     "r": 0.75
-    },
-    {
-     "src": "jagoron-presentation",
-     "w": 3,
-     "hide": false,
-     "alt": "Swapnachura Youth Organization presenting their group work at the JAGORON Project training",
-     "r": 1.33
-    },
-    {
-     "src": "jagoron-groupwork",
-     "w": 3,
-     "hide": false,
-     "alt": "Mustakim Akunjee and his team preparing their action plan at the JAGORON Project training",
-     "r": 1.33
-    },
-    {
-     "src": "jagoron-session",
-     "w": 6,
-     "hide": false,
-     "alt": "Mustakim Akunjee listening during a session of the JAGORON Project training",
-     "r": 1.33
     }
    ]
   },
