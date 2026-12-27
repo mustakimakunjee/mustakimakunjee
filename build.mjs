@@ -3,7 +3,7 @@
 // Runs on every Vercel deploy (vercel.json buildCommand) and locally: node build.mjs
 // The /admin page edits data/journey.json, so Journey cards are edited there or in that file,
 // never by hand inside the journey:start / journey:end markers in index.html.
-import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -11,6 +11,20 @@ const root = dirname(fileURLToPath(import.meta.url));
 const rd = (p) => readFileSync(join(root, p), 'utf8');
 const wr = (p, t) => writeFileSync(join(root, p), t, 'utf8');
 const today = new Date().toISOString().slice(0, 10);
+
+// Photos added as base64 text in assets/img-src/*.webp.b64 are decoded to
+// real WebP files in assets/img/ on every build (same method as sjs.pro.bd).
+{
+  const srcDir = join(root, 'assets/img-src');
+  if (existsSync(srcDir)) {
+    mkdirSync(join(root, 'assets/img'), { recursive: true });
+    for (const f of readdirSync(srcDir)) {
+      if (!f.endsWith('.b64')) continue;
+      const out = join(root, 'assets/img', f.slice(0, -4));
+      writeFileSync(out, Buffer.from(readFileSync(join(srcDir, f), 'utf8').trim(), 'base64'));
+    }
+  }
+}
 
 // ---------- Journey cards ----------
 const bnAttr = (o) => (o && o.bn ? ` data-bn="${o.bn}"` : '');
@@ -23,7 +37,7 @@ export function renderJourney(data) {
       : '';
     const photos = (c.photos || []).map((p) =>
       `          <button class="c${p.w || 3} r2${p.hide ? ' more' : ''}" data-full="/assets/img/${p.src}.${ext(p)}"><img src="/assets/img/${p.src}-s.${ext(p)}" alt="${p.alt || ''}" loading="lazy"></button>\n`).join('');
-    return `      <article class="ev rv"${c.anchor ? ` id="${c.anchor}"` : ''} data-cat="${c.cat}"><span class="dot"></span><div class="gl">\n` +
+    return `      <article class="ev rv${c.hide ? ' ev-more' : ''}"${c.anchor ? ` id="${c.anchor}"` : ''} data-cat="${c.cat}"><span class="dot"></span><div class="gl">\n` +
       `        <div><span class="when"${bnAttr(c.when)}>${c.when.en}</span><h3${bnAttr(c.title)}>${c.title.en}</h3>${paras}${link}</div>\n` +
       `        <div class="mos">\n${photos}        </div>\n      </div></article>\n`;
   }).join('');
