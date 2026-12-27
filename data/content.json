@@ -1134,36 +1134,6 @@
  ],
  "gallery": [
   {
-   "src": "p11",
-   "alt": "Mustakim Akunjee receiving the first-place quiz prize at the JAGORON Project training, Khulna",
-   "r": 0.75
-  },
-  {
-   "src": "p12",
-   "alt": "Mustakim Akunjee, mirror selfie during the JAGORON Project training in Khulna",
-   "r": 0.75
-  },
-  {
-   "src": "p13",
-   "alt": "Swapnachura Youth Organization presenting at the JAGORON Project training",
-   "r": 0.75
-  },
-  {
-   "src": "p14",
-   "alt": "Mustakim Akunjee in group work at the JAGORON Project training",
-   "r": 0.75
-  },
-  {
-   "src": "p15",
-   "alt": "Mustakim Akunjee in a training session of the JAGORON Project, Khulna",
-   "r": 0.75
-  },
-  {
-   "src": "p16",
-   "alt": "Mustakim Akunjee taking notes at the JAGORON Project training",
-   "r": 0.75
-  },
-  {
    "src": "p1",
    "alt": "Mustakim Akunjee on a riverbank in a blue shirt",
    "r": 0.67
@@ -1202,6 +1172,11 @@
    "src": "p10",
    "alt": "Mustakim Akunjee, mirror selfie by the window in Khulna",
    "r": 1.0
+  },
+  {
+   "src": "p12",
+   "alt": "Mustakim Akunjee, mirror selfie during the JAGORON Project training in Khulna",
+   "r": 0.75
   }
  ],
  "typed": {
