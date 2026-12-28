@@ -808,7 +808,7 @@ if(fine&&!reduce){
   q('.gl').forEach(function(c){c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px')})});
 }
 
-q('.filters button').forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f;q('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});q('.ev').forEach(function(s){var on=f==='all'||s.dataset.cat===f;s.classList.toggle('off',!on);if(on)s.classList.add('in')})})});
+q('.filters button').forEach(function(b){b.addEventListener('click',function(){var f=b.dataset.f;q('.filters button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});q('.ev').forEach(function(s){var on=f==='all'||s.dataset.cat===f;s.classList.toggle('off',!on);if(on)s.classList.add('in');if(s.classList.contains('ev-more'))s.classList.toggle('open',f!=='all'&&on)});var jm2=document.getElementById('journey-more');if(jm2)jm2.style.display=f==='all'?'':'none'})});
 var jm=document.getElementById('journey-more');if(jm){if(!q('.ev-more').length)jm.style.display='none';jm.addEventListener('click',function(){var open=false;q('.ev-more').forEach(function(s){open=s.classList.toggle('open');if(open)s.classList.add('in')});jm.textContent=open?(lang==='bn'?'কম দেখুন':'See less'):(lang==='bn'?'আরও দেখুন':'See more');jm.setAttribute('aria-expanded',open?'true':'false')})}
 
 q('.mos').forEach(function(m){var b=q('[data-full]',m);b.forEach(function(x,i){if(i>=6)x.classList.add('more')});var v=b.filter(function(x){return !x.classList.contains('more')}),h=b.length-v.length;if(h&&v.length)v[v.length-1].setAttribute('data-more','+'+h)});
