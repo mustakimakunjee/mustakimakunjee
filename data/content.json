@@ -112,8 +112,8 @@
    "k": "hero-5",
    "sec": "hero",
    "tag": "p",
-   "en": "Founder &amp; CEO of <strong>Fanrmer Limited</strong>. I work for human rights, and I team up with young people who want to change things where they live.",
-   "bn": "<strong>Fanrmer Limited</strong>-এর প্রতিষ্ঠাতা ও সিইও। মানবাধিকার নিয়ে কাজ করি, আর তরুণদের সাথে মিলে নিজের এলাকায় পরিবর্তন আনার চেষ্টা করি।"
+   "en": "Founder &amp; CEO of <a href=\"https://fanrmer.com.bd/\" target=\"_blank\" rel=\"noopener\" style=\"text-decoration:underline;text-underline-offset:3px\"><strong>Fanrmer Limited</strong></a>. I work for human rights, and I team up with young people who want to change things where they live.",
+   "bn": "<a href='https://fanrmer.com.bd/' target='_blank' rel='noopener' style='text-decoration:underline;text-underline-offset:3px'><strong>Fanrmer Limited</strong></a>-এর প্রতিষ্ঠাতা ও সিইও। মানবাধিকার নিয়ে কাজ করি, আর তরুণদের সাথে মিলে নিজের এলাকায় পরিবর্তন আনার চেষ্টা করি।"
   },
   {
    "k": "hero-6",
@@ -904,8 +904,8 @@
    "k": "faq-6",
    "sec": "faq",
    "tag": "div",
-   "en": "Fanrmer Limited is a web and digital solutions company, founded and led by Mustakim Akunjee as CEO. Website: <a href=\"https://www.fanrmer.com.bd/\" target=\"_blank\" rel=\"noopener\">fanrmer.com.bd</a>",
-   "bn": "Fanrmer Limited একটি ওয়েব ও ডিজিটাল সলিউশন প্রতিষ্ঠান, যার প্রতিষ্ঠাতা ও সিইও মুস্তাকিম আকুঞ্জী। ওয়েবসাইট: <a href='https://www.fanrmer.com.bd/' target='_blank' rel='noopener'>fanrmer.com.bd</a>"
+   "en": "Fanrmer Limited is a web and digital solutions company, founded and led by Mustakim Akunjee as CEO. Website: <a href=\"https://fanrmer.com.bd/\" target=\"_blank\" rel=\"noopener\">fanrmer.com.bd</a>",
+   "bn": "Fanrmer Limited একটি ওয়েব ও ডিজিটাল সলিউশন প্রতিষ্ঠান, যার প্রতিষ্ঠাতা ও সিইও মুস্তাকিম আকুঞ্জী। ওয়েবসাইট: <a href='https://fanrmer.com.bd/' target='_blank' rel='noopener'>fanrmer.com.bd</a>"
   },
   {
    "k": "faq-7",
@@ -1084,12 +1084,12 @@
   {
    "k": "link-1",
    "label": "My company fanrmer.com.bd →",
-   "url": "https://www.fanrmer.com.bd/"
+   "url": "https://fanrmer.com.bd/"
   },
   {
    "k": "link-2",
    "label": "01 Founder & CEO Fanrmer Limited A web and digital solutions",
-   "url": "https://www.fanrmer.com.bd/"
+   "url": "https://fanrmer.com.bd/"
   },
   {
    "k": "link-3",
@@ -1114,7 +1114,7 @@
   {
    "k": "link-7",
    "label": "fanrmer.com.bd",
-   "url": "https://www.fanrmer.com.bd/"
+   "url": "https://fanrmer.com.bd/"
   },
   {
    "k": "link-8",
