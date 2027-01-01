@@ -748,7 +748,7 @@ footer .logo{color:#fff}
       </div>
     </div>
     <div class="ft-bot">
-      <span data-t="footer-3" data-bn="© ২০২৬ মুস্তাকিম আকুঞ্জী">© 2026 Mustakim Akunjee</span>
+      <span data-t="footer-3" data-bn="© {year} মুস্তাকিম আকুঞ্জী">© <b class="yr"></b> Mustakim Akunjee</span>
       <a class="totop" href="#top" aria-label="Back to top"><svg><use href="#i-arrow"/></svg></a>
     </div>
   </div>
@@ -777,7 +777,7 @@ var lang='en',els=q('[data-bn]');els.forEach(function(e){e.dataset.en=e.innerHTM
 var roles={"en":["an Entrepreneur","a Human Rights Activist","a Youth Organizer","the CEO of Fanrmer","the COO of Khulna Setup","the Founder of Blood Hood","an Esports Organizer","a Web Developer"],"bn":["উদ্যোক্তা","মানবাধিকার কর্মী","যুব সংগঠক","Fanrmer-এর সিইও","খুলনা সেটআপের সিওও","Blood Hood-এর প্রতিষ্ঠাতা","ই-স্পোর্টস সংগঠক","ওয়েব ডেভেলপার"]};
 var ri=0,ci=0,del=false,R=d.getElementById('role');
 function setLang(l){lang=l;root.lang=l;els.forEach(function(e){e.innerHTML=l==='bn'?e.dataset.bn:e.dataset.en});q('.lang').forEach(function(b){b.textContent=l==='bn'?'English':'বাংলা';b.setAttribute('aria-label',l==='bn'?'View in English':'বাংলায় দেখুন')});try{localStorage.setItem('lang',l)}catch(e){}ri=0;ci=0;del=false;if(reduce)R.textContent=roles[l][0]}
-lang=root.lang==='bn'?'bn':'en';
+lang=root.lang==='bn'?'bn':'en';var Y=new Date().getFullYear();q('.yr').forEach(function(e){e.textContent=lang==='bn'?String(Y).replace(/\d/g,function(c){return '০১২৩৪৫৬৭৮৯'[c]}):Y});
 q('.ev .gl>div:first-child').forEach(function(c){var ps=q('p',c);if(!ps.length)return;var w=d.createElement('div');w.className='txt';c.insertBefore(w,ps[0]);ps.forEach(function(x){w.appendChild(x)});w.classList.add('clamp');var lh=parseFloat(getComputedStyle(w).lineHeight)||24;if(w.scrollHeight<=w.clientHeight+lh*1.5){w.classList.remove('clamp');return}var t=lang==='bn'?['আরও দেখুন','কম দেখুন']:['See more','See less'],b=d.createElement('button');b.type='button';b.className='seemore';b.textContent=t[0];b.setAttribute('aria-expanded','false');c.insertBefore(b,w.nextSibling);b.addEventListener('click',function(){var o=w.classList.toggle('open');b.textContent=t[o?1:0];b.setAttribute('aria-expanded',o?'true':'false')})});
 q('.lang').forEach(function(b){b.addEventListener('click',function(){location.href=(lang==='bn'?'/':'/bn/')+location.hash})});
 

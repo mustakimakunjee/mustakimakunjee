@@ -1034,8 +1034,8 @@
    "k": "footer-3",
    "sec": "footer",
    "tag": "span",
-   "en": "© 2026 Mustakim Akunjee",
-   "bn": "© ২০২৬ মুস্তাকিম আকুঞ্জী"
+   "en": "© {year} Mustakim Akunjee",
+   "bn": "© {year} মুস্তাকিম আকুঞ্জী"
   },
   {
    "k": "faq-12",

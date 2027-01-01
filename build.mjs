@@ -59,7 +59,7 @@ const content = JSON.parse(rd('data/content.json'));
     const x = T[k]; if (!x) return m;
     if (x.bn) attrs = /\sdata-bn="/.test(attrs) ? attrs.replace(/\sdata-bn="[^"]*"/, () => ` data-bn="${x.bn}"`) : attrs.replace(` data-t="${k}"`, () => ` data-t="${k}" data-bn="${x.bn}"`);
     else attrs = attrs.replace(/\sdata-bn="[^"]*"/, '');
-    return `<${tag}${attrs}>${x.en}</${tag}>`;
+    return `<${tag}${attrs}>${String(x.en).replace('{year}','<b class="yr"></b>')}</${tag}>`;
   });
   const L = Object.fromEntries(content.links.map((x) => [x.k, x]));
   s = s.replace(/(<a\b[^>]*?\sdata-l="([\w-]+)"[^>]*?\shref=")[^"]*"/g, (m, pre, k) => (L[k] ? pre + esc(L[k].url) + '"' : m));
@@ -142,7 +142,7 @@ const unescape = (t) => t.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) =>
   e[0] === '#' ? String.fromCodePoint(e[1] === 'x' || e[1] === 'X' ? parseInt(e.slice(2), 16) : +e.slice(1)) : (ENT[e] ?? m));
 const swapRe = /<(a|span|p|h2|h3|h4|b|small|div|li|summary|button|strong)((?:\s[^>]*?)?\sdata-bn="[^"]*"[^>]*)>([\s\S]*?)<\/\1>/g;
 let bn = s;
-for (let i = 0; i < 3; i++) bn = bn.replace(swapRe, (m, tag, attrs) => `<${tag}${attrs}>${unescape(/data-bn="([^"]*)"/.exec(attrs)[1])}</${tag}>`);
+for (let i = 0; i < 3; i++) bn = bn.replace(swapRe, (m, tag, attrs) => `<${tag}${attrs}>${unescape(/data-bn="([^"]*)"/.exec(attrs)[1]).replace('{year}','<b class="yr"></b>')}</${tag}>`);
 const once = (re, to) => { bn = bn.replace(re, to); };
 once('<html lang="en">', '<html lang="bn">');
 const SB = content.seo.bn, escb = (t) => String(t ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
